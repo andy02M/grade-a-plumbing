@@ -5810,7 +5810,7 @@
     "releasedDate": "2026-11-28"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "driveway grated drain pooling",
     "review": {
@@ -5926,7 +5926,8 @@
           "answer": "Do not lift heavy or unsafe components. Describe access and visible damage from a safe position and let the provider plan the appropriate inspection."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-11-29"
   },
   {
     "status": "ready",

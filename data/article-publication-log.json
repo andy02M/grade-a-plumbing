@@ -1309,5 +1309,20 @@
     "recordedAt": "2026-11-28T03:49:12.757Z",
     "slug": "heat-pump-hot-water-noise-operation-faults-neighbours",
     "url": "https://melbourne.gradeaplumbing.store/blog/heat-pump-hot-water-noise-operation-faults-neighbours/"
+  },
+  {
+    "date": "2026-11-29",
+    "outcome": "prepared",
+    "recordedAt": "2026-11-29T02:55:31.625Z",
+    "slug": "driveway-grate-pooling-surface-channel-outlet-assessment",
+    "words": 1206,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-18",
+      "reviewer": "AI editorial source review; not practitioner certification",
+      "notes": "Driveway surface-to-channel-to-outlet assessment, not broad stormwater/sewer article. BPC exclusion of grated channels from drainage class explicitly retained. No grate lifting, confined entry, flow design or DIY excavation."
+    }
   }
 ]
