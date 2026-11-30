@@ -5930,7 +5930,7 @@
     "releasedDate": "2026-11-29"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "laundromat equipment change plumbing coordination",
     "review": {
@@ -6049,7 +6049,8 @@
       "locationSlugs": [
         "melbourne"
       ]
-    }
+    },
+    "releasedDate": "2026-11-30"
   },
   {
     "status": "ready",

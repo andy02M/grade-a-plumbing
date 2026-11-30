@@ -5400,5 +5400,117 @@
     ],
     "publishedDate": "2026-11-29",
     "updatedDate": "2026-11-29"
+  },
+  {
+    "title": "Laundromat Equipment Changes: Coordinate Plumbing Before Machines Arrive",
+    "slug": "laundromat-equipment-changes-plumbing-coordination",
+    "metaTitle": "Laundromat Equipment Change Plumbing | Grade A Plumbing",
+    "metaDescription": "Plan a laundromat machine change around equipment data, simultaneous demand, wastewater questions, building permissions and the full installation handover.",
+    "excerpt": "Changing commercial laundry machines is more than matching a connection. Build a coordinated brief before delivery, removal and reopening are booked.",
+    "relatedServices": [
+      "commercial-plumbing",
+      "hot-water"
+    ],
+    "relatedArticles": [
+      "how-long-does-a-hot-water-system-last"
+    ],
+    "sources": [
+      {
+        "title": "Greater Western Water: trade waste",
+        "url": "https://www.gww.com.au/water-waste/trade-waste",
+        "checkedDate": "2026-10-18"
+      },
+      {
+        "title": "Australian Government: commercial process heat and steam",
+        "url": "https://www.energy.gov.au/business/equipment-guides/process-heat-and-steam",
+        "checkedDate": "2026-10-18"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A replacement machine can change the operating brief",
+        "paragraphs": [
+          "A laundromat replacing equipment should not assume that matching the old machine's footprint establishes compatibility. Capacity, cycle behaviour, connection requirements and the pattern of use can differ. A like-for-like commercial description is useful only when the relevant details have actually been compared. Begin with a coordinated equipment and plumbing assessment before committing to a delivery date.",
+          "Separate the reason for the change from the proposed solution. Is the business replacing a failed machine, adding capacity, changing its mix of equipment or trying to address operating costs? These objectives can require different investigations. A machine fault does not prove the building services are unsuitable, and a larger replacement does not establish that the existing infrastructure can serve it.",
+          "Create a versioned equipment schedule listing what stays, what leaves and what is proposed. Include exact models where selected and identify any choice still under consideration. Share the same schedule with the equipment supplier, plumber, building contact and other relevant advisers. This avoids a quotation based on a model that later changes without anyone checking the implications."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Obtain technical information from the supplier, not a sales summary",
+        "paragraphs": [
+          "Ask for the manufacturer's current installation documentation and the supplier's division of responsibilities. A sales brochure may describe drum capacity and programmes while omitting the connection information an installer needs. Confirm who supplies and installs each connection, who removes the old equipment and who performs the final commissioning. Do not treat delivery and installation as interchangeable services.",
+          "Identify which figures describe one cycle, a maximum rate or a typical average. These values answer different questions. If the supplier provides water or heating estimates, ask what programme and operating assumptions they represent. Avoid multiplying a marketing average by the number of machines and treating the result as a plumbing design specification.",
+          "Record any proposed shared systems, chemical dosing arrangements or other connected equipment for the appropriate advisers. Do not alter hoses, drainage connections or machine settings to make a new unit fit the old arrangement. A suitable installation needs an assessment of the particular equipment and site, and electrical or gas work may involve separate qualified practitioners.",
+          "Consider a supplier proposing a more efficient machine that uses a different cycle sequence from the outgoing unit. Its total water consumption may look favourable while the timing of its demand changes. Ask the relevant advisers which specification governs the plumbing assessment. This keeps a genuine efficiency objective separate from the unsupported assumption that lower total use means every existing connection remains suitable."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Discuss simultaneous operation and actual demand",
+        "paragraphs": [
+          "Explain how the laundromat normally operates: opening hours, busy periods, equipment mix and any planned changes in customer use. A site with spare machines most of the day may still have concentrated peaks. The assessment should consider how the relevant equipment operates together, not merely whether a single replacement can be connected when everything else is idle.",
+          "If commercial hot water or process heating is involved, provide available usage and equipment records. Australian Government process heating guidance highlights metering, maintenance and matching operation to loads. That supports asking for evidence-based demand assumptions; it does not provide a laundromat design or justify applying industrial savings examples to this business.",
+          "Keep business targets distinct from technical capacity. You can explain that the objective is to handle a busier weekend period without prescribing the pipe sizes or system output yourself. Ask the relevant designer or practitioner to explain the basis of the recommended arrangement and any limits. Where information is insufficient, a staged assessment is more credible than a guarantee based on a quick photograph."
+        ],
+        "sourceUrls": [
+          "https://www.energy.gov.au/business/equipment-guides/process-heat-and-steam"
+        ]
+      },
+      {
+        "heading": "Raise wastewater questions before the connection changes",
+        "paragraphs": [
+          "Greater Western Water provides a trade waste pathway for business activities and associated wastewater questions. For a laundromat equipment change, identify the relevant retailer and describe the proposed operation rather than assuming the old arrangement covers new volumes or processes. Different premises and retailers can require different information; this guide does not prescribe treatment equipment or classify your discharge.",
+          "Explain the machines involved, their proposed use and relevant product information to the utility when requested. Keep existing consent documents or correspondence available, but check whether they relate to the current operator and arrangement. A previous approval should not be paraphrased as permission for every future machine change.",
+          "Ask how any utility conditions interact with the installation and commissioning sequence. The plumbing contractor may need current technical information or a confirmed layout before finalising the proposal. Do not wait until equipment arrives to disclose that a drainage or trade waste question remains unresolved. Keep the written response and the equipment schedule together so later changes can be checked against the same brief."
+        ],
+        "sourceUrls": [
+          "https://www.gww.com.au/water-waste/trade-waste"
+        ]
+      },
+      {
+        "heading": "Sequence removal, installation and access deliberately",
+        "paragraphs": [
+          "Delivery logistics can determine whether a technically suitable installation is practical. Confirm access dimensions, loading arrangements, lifting responsibilities and the route through the premises with the appropriate suppliers. Tell the plumber when old equipment will be safely disconnected and available for removal. Do not allow the installation sequence to depend on an assumption that another contractor will complete a task nobody has accepted.",
+          "Agree how customer access will be managed during the work. Some changes may require a wider closure than the footprint of the machine itself, particularly where shared services or movement routes are affected. Ask who controls barriers and reopening communication. An expected appointment window is not a promise of uninterrupted trading.",
+          "Identify property permissions and shared service constraints before scheduling an interruption. The building manager may need to coordinate water access or work affecting other occupiers. Record who is authorised to approve additional work if hidden conditions are found after removal. Without that contact, a straightforward installation can pause while equipment is disconnected and customers are waiting."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Define commissioning and records as part of the scope",
+        "paragraphs": [
+          "Ask each supplier what completion means for its part of the work. Plumbing connections, electrical work, machine commissioning and payment system setup may be separate stages. A machine being physically in place does not establish that all functions have been checked or that the whole laundromat is ready to reopen.",
+          "Request a clear record of what was installed, what was assessed and any remaining recommendations. Keep model details, instructions and service contacts with the business's equipment register. If trial operation is part of commissioning, the responsible parties should define it for the actual equipment and installation. Staff should not improvise repeated cycles or adjust technical settings to prove that the system works.",
+          "After reopening, use ordinary operating records to identify unexpected changes in consumption, performance or complaints. Compare similar periods and note changes in machine use. A new issue should be reported with the model, symptoms and installation reference. Do not assume every post-installation problem is caused by the new machine, but do not dismiss it simply because the initial commissioning was completed."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Make the first enquiry a coordination discussion",
+        "paragraphs": [
+          "Send the premises suburb, the existing and proposed equipment schedule, supplier documentation and intended changeover sequence. Identify the business's main objective and any unresolved utility or property questions. Ask whether the next step is a site assessment or a defined installation proposal. A clear brief helps avoid buying an attractive machine and only later discovering that its supporting work was excluded.",
+          "Contact Grade A Plumbing on (02) 5837 5457 or support@gradeaplumbing.store to discuss the commercial plumbing scope. Availability, specialist involvement, costs and timing require confirmation. The Melbourne homepage and commercial plumbing page provide related information. This guide is not a laundromat design, utility approval or promise that existing connections can accommodate a particular machine."
+        ],
+        "sourceUrls": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is the same machine footprint enough to confirm plumbing compatibility?",
+        "answer": "No. Obtain the actual installation requirements and assess the proposed equipment with the site's services and operating pattern."
+      },
+      {
+        "question": "Who should coordinate the changeover?",
+        "answer": "Nominate an authorised business or project contact who can align the equipment supplier, relevant trades, building manager and utility enquiries where needed."
+      }
+    ],
+    "author": "Grade A Plumbing",
+    "status": "published",
+    "locationSlugs": [
+      "melbourne"
+    ],
+    "publishedDate": "2026-11-30",
+    "updatedDate": "2026-11-30"
   }
 ]
