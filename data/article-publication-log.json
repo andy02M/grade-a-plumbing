@@ -1375,5 +1375,20 @@
     "recordedAt": "2026-12-01T10:35:01.309Z",
     "slug": "holiday-home-plumbing-preparation-plan",
     "url": "https://melbourne.gradeaplumbing.store/blog/holiday-home-plumbing-preparation-plan/"
+  },
+  {
+    "date": "2026-12-03",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-03T00:13:19.207Z",
+    "slug": "replacing-dishwasher-installation-scope-before-delivery",
+    "words": 1263,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-19",
+      "reviewer": "AI editorial review in this chat; not a licensed plumbing inspection",
+      "notes": "Original customer decision and enquiry guide. Primary government, regulator or manufacturer sources reviewed 18–19 October 2026; source-specific technical statements cited. No DIY installation procedure, invented business evidence, prices or manufacturer-authorised status. Review again if model documents or release conditions change."
+    }
   }
 ]

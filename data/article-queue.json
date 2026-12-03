@@ -6178,7 +6178,7 @@
     "releasedDate": "2026-12-01"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "replacement dishwasher installation planning",
     "review": {
@@ -6290,7 +6290,8 @@
           "answer": "An advertised width is not a complete fit assessment. Use the exact product documents and have the relevant professional confirm the opening, door movement, connections and any additional work."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-03"
   },
   {
     "status": "ready",
