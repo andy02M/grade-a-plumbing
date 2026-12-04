@@ -5731,5 +5731,115 @@
     ],
     "publishedDate": "2026-12-03",
     "updatedDate": "2026-12-03"
+  },
+  {
+    "title": "Rainwater Pump Not Supplying Water: Separate Tank Supply, Controls and Outlet Symptoms",
+    "slug": "rainwater-pump-not-supplying-water-assessment",
+    "metaTitle": "Rainwater Pump Not Supplying Water | Grade A Plumbing",
+    "metaDescription": "Report a rainwater supply problem without guessing the pump has failed. Separate tank level, connected outlets, controls and safe professional assessment.",
+    "author": "Grade A Plumbing",
+    "status": "published",
+    "excerpt": "A silent or noisy pump is only one observation. An existing rainwater-system enquiry should explain what supply has changed and which equipment is involved.",
+    "locationSlugs": [
+      "melbourne"
+    ],
+    "relatedServices": [
+      "emergency-plumber"
+    ],
+    "relatedArticles": [
+      "buying-home-rainwater-tank-questions-before-relying-on-it"
+    ],
+    "sources": [
+      {
+        "title": "Victorian Government: getting the most out of a rainwater tank",
+        "url": "https://www.water.vic.gov.au/water-sources/diverse-water-sources/how-to-get-the-most-out-of-your-rainwater-tank",
+        "checkedDate": "2026-10-18"
+      },
+      {
+        "title": "YourHome: rainwater",
+        "url": "https://www.yourhome.gov.au/water/rainwater",
+        "checkedDate": "2026-10-18"
+      },
+      {
+        "title": "Victorian Department of Health: rainwater",
+        "url": "https://www.health.vic.gov.au/water/rainwater",
+        "checkedDate": "2026-10-18"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Begin with the missing supply, not a replacement pump",
+        "sourceUrls": [
+          "https://www.water.vic.gov.au/water-sources/diverse-water-sources/how-to-get-the-most-out-of-your-rainwater-tank"
+        ],
+        "paragraphs": [
+          "If a garden tap, toilet supply or other outlet that you believe uses rainwater stops working, it is natural to blame the pump. That is only a starting hypothesis. The enquiry should identify which supply has changed, what the pump appears to do and what is known about the tank arrangement. Victorian Government rainwater guidance describes pumps and mains switching devices as parts of a system rather than interchangeable stand-alone accessories. This guide concerns a problem with an existing installation; it is not a guide to choosing a tank or instructions for servicing pump internals.",
+          "Describe whether no water arrives, supply is intermittent, or the outlet still works but the rainwater system seems inactive. A working fixture does not establish which source is supplying it where a backup arrangement exists. Likewise, hearing a motor does not demonstrate that the intended water reaches the outlet. Use the exact observation rather than a diagnosis such as seized pump or empty tank unless that fact has been established. Tell the service provider whether the installation previously worked as expected and when the change was first noticed. An unknown history is worth stating honestly, particularly if you recently moved into the property."
+        ]
+      },
+      {
+        "heading": "Identify the connected uses and the equipment you can safely see",
+        "sourceUrls": [
+          "https://www.yourhome.gov.au/water/rainwater"
+        ],
+        "paragraphs": [
+          "List the outlets you understand to be connected to the tank and distinguish confirmed connections from assumptions. You may have inherited a label or been told that all toilets use rainwater without seeing installation documents. Offer that information as background, not proof of the pipe arrangement. If accessible without moving equipment, note the pump brand, model and any controller label. An external pump and a submerged pump can present very different visible access, so do not expect every system to match an online photograph. Avoid removing covers, opening electrical enclosures or reaching into the tank for identification.",
+          "Look for the relevant user manual among the property documents. The ordinary user instructions are different from a service manual, and an unfamiliar model should not be reset by copying another product's sequence. If a display is visible from a safe position, report the message exactly rather than translating it into a fault code description found for another model. Do not repeatedly cycle power in an attempt to force operation. Tell the provider about previous service visits and any recent change to connected appliances or garden plumbing. That context can help define the assessment without assuming that a coinciding change caused the fault."
+        ]
+      },
+      {
+        "heading": "Treat tank level as information, not an invitation to enter",
+        "sourceUrls": [
+          "https://www.water.vic.gov.au/water-sources/diverse-water-sources/how-to-get-the-most-out-of-your-rainwater-tank"
+        ],
+        "paragraphs": [
+          "Supply depends on more than the motor. If the tank has a safely readable level indicator, report what it shows and when you observed it. Do not climb onto the tank or remove a lid to obtain a more confident estimate. Victorian Government guidance explicitly warns against entering rainwater tanks because they are hazardous confined spaces. An inaccessible tank level can remain an unknown for the professional assessment. Recent rain does not prove that the tank collected water, just as a dry week does not prove the tank is empty. Collection, storage and use depend on the actual installation.",
+          "If water level is uncertain, explain whether the tank has an indicator and whether collection or overflow behaviour has changed. Do not disconnect a pipe, remove an inlet screen or open a valve to see what comes out. A pump symptom may need investigation alongside the collection and control arrangement, but that does not justify a whole-system replacement conclusion before inspection. Ask the provider whether the initial visit can identify the source of the supply interruption and what access is required. The purpose of discussing level is to improve the question, not to transfer confined-space or equipment work to the homeowner."
+        ]
+      },
+      {
+        "heading": "Keep water-quality concerns separate from a flow complaint",
+        "sourceUrls": [
+          "https://www.health.vic.gov.au/water/rainwater"
+        ],
+        "paragraphs": [
+          "A supply interruption and a water-quality concern may occur together, but restoring flow does not establish that the water is suitable for every use. Tell the provider if the complaint includes unusual appearance, odour, visible contamination or an unknown maintenance history. Do not taste water to test it. The Victorian Department of Health provides rainwater guidance because collection and maintenance affect quality; a pump assessment alone is not a drinking-water assessment. If the tank is used for drinking or food preparation, make that known and seek the appropriate health advice rather than treating a successful pump restart as a water-safety result.",
+          "Keep the requested outcome specific. You might need a plumbing assessment of lost supply, advice on a maintenance issue, or a separate investigation of water quality. Ask who can address each part and what information they need. Do not mix disinfectants, add treatment products or improvise filtration based on a generic fault article. A provider may need details of the actual source, intended use and system arrangement before recommending anything. If an outlet is labelled for non-drinking use, do not reinterpret that label because the tank looks clean from outside. Equipment operation and suitability of the supplied water answer different questions."
+        ]
+      },
+      {
+        "heading": "Respect the boundary between plumbing and electrical assessment",
+        "sourceUrls": [
+          "https://www.water.vic.gov.au/water-sources/diverse-water-sources/how-to-get-the-most-out-of-your-rainwater-tank"
+        ],
+        "paragraphs": [
+          "A rainwater pump installation involves water equipment and an electrical supply. If wiring, sockets or equipment may be wet or damaged, keep away and obtain appropriate professional or emergency advice. Do not remove plugs with wet hands, open electrical covers or test wiring. The Victorian Government's rainwater guidance recognises that an electrician may be needed for a safe pump power supply. A plumbing enquiry should therefore mention any electrical concern before attendance. Do not ask a plumber to confirm electrical safety outside the relevant scope, and do not assume a lack of motor noise proves the pump itself has failed.",
+          "Ask the provider what they can assess and when another specialist might be required. Model-specific user instructions may identify allowed user observations, but they do not authorise internal servicing. If the manufacturer or installer has supplied a support process, have those details ready. Avoid bypassing a controller or mains switching arrangement to obtain temporary water. A shortcut can alter protections or connections that you do not fully understand. If a temporary arrangement is needed for essential facilities, ask for suitable professional advice. A clear division of responsibility helps the diagnosis proceed without one trade assuming that the other has already verified a different part of the installation. The related emergency plumbing page is relevant only if you are reporting an actual uncontrolled plumbing leak. Pump non-supply alone is not presented here as an emergency, and that service link does not imply that Grade A Plumbing services every pump model."
+        ]
+      },
+      {
+        "heading": "Choose the next step from findings, not pump noise alone",
+        "sourceUrls": [
+          "https://www.water.vic.gov.au/water-sources/diverse-water-sources/how-to-get-the-most-out-of-your-rainwater-tank",
+          "https://www.yourhome.gov.au/water/rainwater"
+        ],
+        "paragraphs": [
+          "When an assessment is proposed, ask whether it covers the pump, controller, connected plumbing and any relevant supply arrangement, and what cannot be accessed. If replacement is recommended, ask which finding supports that recommendation and whether it addresses the original missing-supply symptom. A quieter or larger pump is not automatically a suitable solution for the installed system. Clarify what any quote includes, how the work will be checked and which user instructions will be provided afterwards. Keep a repair conclusion distinct from an observation that further investigation is needed. Do not interpret a provisional explanation as confirmation that every tank component has been examined.",
+          "For a Melbourne rainwater plumbing enquiry, contact Grade A Plumbing on (02) 5837 5457 or email support@gradeaplumbing.store. Identify the affected outlet, any visible model information and whether electrical or water-quality concerns are present. Confirm the appropriate service scope and availability before booking; not every pump or electrical task is necessarily included in a plumbing visit. A useful enquiry can be made without entering the tank, dismantling equipment or forcing a reset. It should leave the assessor with a clear sequence: the supply that changed, the components actually known to be connected, the observations available and the uncertainties still needing professional attention."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "If the pump is silent, does it need replacing?",
+        "answer": "Not necessarily. The supply, controls and installed arrangement need assessment. Do not diagnose the motor from sound alone or open electrical components."
+      },
+      {
+        "question": "Can a pump repair confirm rainwater is safe to drink?",
+        "answer": "No. Restoring flow is not a water-quality assessment. Explain the intended uses and seek appropriate health advice if drinking-water suitability is uncertain."
+      }
+    ],
+    "publishedDate": "2026-12-04",
+    "updatedDate": "2026-12-04"
   }
 ]

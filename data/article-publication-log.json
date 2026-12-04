@@ -1397,5 +1397,20 @@
     "recordedAt": "2026-12-03T00:14:23.430Z",
     "slug": "replacing-dishwasher-installation-scope-before-delivery",
     "url": "https://melbourne.gradeaplumbing.store/blog/replacing-dishwasher-installation-scope-before-delivery/"
+  },
+  {
+    "date": "2026-12-04",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-04T03:00:55.487Z",
+    "slug": "rainwater-pump-not-supplying-water-assessment",
+    "words": 1254,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-18",
+      "reviewer": "AI editorial source review; not practitioner certification",
+      "notes": "Existing-system fault enquiry distinct from tank purchase guide. Manufacturer-specific boundaries; no pump priming, electric testing, bypass, unsafe tank entry or potable-water assurance."
+    }
   }
 ]
