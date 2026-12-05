@@ -6415,7 +6415,7 @@
     "releasedDate": "2026-12-04"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "after hours commercial plumbing quote questions",
     "review": {
@@ -6534,7 +6534,8 @@
       "locationSlugs": [
         "melbourne"
       ]
-    }
+    },
+    "releasedDate": "2026-12-05"
   },
   {
     "status": "ready",
