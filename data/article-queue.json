@@ -6538,7 +6538,7 @@
     "releasedDate": "2026-12-05"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "onsite wastewater system owner records",
     "review": {
@@ -6654,7 +6654,8 @@
           "answer": "No. Confirm the required service and provider suitability before booking. Council records or specialist onsite wastewater expertise may be needed."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-06"
   },
   {
     "status": "ready",

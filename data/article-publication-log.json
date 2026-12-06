@@ -1441,5 +1441,20 @@
     "recordedAt": "2026-12-05T03:30:37.434Z",
     "slug": "after-hours-commercial-plumbing-quote-scope-charge-questions",
     "url": "https://melbourne.gradeaplumbing.store/blog/after-hours-commercial-plumbing-quote-scope-charge-questions/"
+  },
+  {
+    "date": "2026-12-06",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-06T03:06:36.329Z",
+    "slug": "onsite-wastewater-system-owner-handover-records",
+    "words": 1297,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-19",
+      "reviewer": "AI editorial review in this chat; not a licensed plumbing inspection",
+      "notes": "Original customer guide reviewed for source relevance, distinct intent and practical usefulness on 19 October 2026. Official references support the cited sections; illustrative scenarios and planning suggestions are editorial, not reported jobs. No DIY technical procedures, invented credentials, prices or response promises. AI editorial review is not a licensed inspection."
+    }
   }
 ]
