@@ -6658,7 +6658,7 @@
     "releasedDate": "2026-12-06"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "bidet seat backflow assessment questions",
     "review": {
@@ -6773,7 +6773,8 @@
           "answer": "This guide does not specify a universal device. Ask the professional to assess the product and site, explain the proposed protection and identify any ongoing testing or maintenance responsibilities."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-07"
   },
   {
     "status": "ready",

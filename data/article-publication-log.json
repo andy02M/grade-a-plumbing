@@ -1463,5 +1463,20 @@
     "recordedAt": "2026-12-06T03:07:53.185Z",
     "slug": "onsite-wastewater-system-owner-handover-records",
     "url": "https://melbourne.gradeaplumbing.store/blog/onsite-wastewater-system-owner-handover-records/"
+  },
+  {
+    "date": "2026-12-07",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-07T03:12:09.304Z",
+    "slug": "bidet-seat-spray-backflow-questions-before-buying",
+    "words": 1273,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-19",
+      "reviewer": "AI editorial review in this chat; not a licensed plumbing inspection",
+      "notes": "Original customer decision and enquiry guide. Primary government, regulator or manufacturer sources reviewed 18–19 October 2026; source-specific technical statements cited. No DIY installation procedure, invented business evidence, prices or manufacturer-authorised status. Review again if model documents or release conditions change."
+    }
   }
 ]
