@@ -6777,7 +6777,7 @@
     "releasedDate": "2026-12-07"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "landscaping near drainage easement",
     "review": {
@@ -6903,7 +6903,8 @@
           "answer": "A plumbing assessment does not replace the asset owner's decision or other applicable approvals. Confirm the required process with the relevant authority and advisers."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-08"
   },
   {
     "status": "ready",
