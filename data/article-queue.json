@@ -7029,7 +7029,7 @@
     "releasedDate": "2026-12-09"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "laundry renovation plumbing planning",
     "review": {
@@ -7150,7 +7150,8 @@
           "answer": "Ask the relevant trades which details must be confirmed first. Do not assume a visual drawing establishes connection positions or service access."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-10"
   },
   {
     "status": "ready",
