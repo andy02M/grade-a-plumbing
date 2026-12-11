@@ -7154,7 +7154,7 @@
     "releasedDate": "2026-12-10"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "household water filter selection maintenance",
     "review": {
@@ -7270,7 +7270,8 @@
           "answer": "Use the specific manufacturer's requirements and the conditions applying to the product. Record the model, completed changes and next action. A reminder alone does not establish every aspect of filter performance."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-11"
   },
   {
     "status": "ready",
