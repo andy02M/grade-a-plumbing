@@ -1573,5 +1573,20 @@
     "recordedAt": "2026-12-11T11:30:11.921Z",
     "slug": "household-water-filter-purpose-maintenance-record",
     "url": "https://melbourne.gradeaplumbing.store/blog/household-water-filter-purpose-maintenance-record/"
+  },
+  {
+    "date": "2026-12-12",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-12T11:46:43.524Z",
+    "slug": "pre-purchase-drainage-inspection-scope-limits",
+    "words": 1224,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-18",
+      "reviewer": "AI editorial source review; not practitioner certification or legal advice",
+      "notes": "Commissioning drainage inspection before purchase, distinct from reading a completed camera report. No contract condition advice, compliance certificate conflation, future guarantee or seller allegation."
+    }
   }
 ]

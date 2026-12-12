@@ -6623,5 +6623,124 @@
     ],
     "publishedDate": "2026-12-11",
     "updatedDate": "2026-12-11"
+  },
+  {
+    "title": "Pre-Purchase Drainage Inspections: Agree on Scope and Limits Before the Visit",
+    "slug": "pre-purchase-drainage-inspection-scope-limits",
+    "metaTitle": "Pre-Purchase Drainage Inspection Scope | Grade A Plumbing",
+    "metaDescription": "Know what to ask before commissioning a drainage inspection for a property purchase: access, inspected sections, evidence, exclusions and unresolved questions.",
+    "author": "Grade A Plumbing",
+    "status": "published",
+    "excerpt": "A drainage inspection is most useful when the buyer understands what it can examine, what access is authorised and which questions remain outside the report.",
+    "locationSlugs": [
+      "melbourne"
+    ],
+    "relatedServices": [
+      "sewer-repairs",
+      "blocked-drains"
+    ],
+    "relatedArticles": [
+      "sewer-repair-vs-pipe-relining",
+      "why-drains-keep-blocking"
+    ],
+    "sources": [
+      {
+        "title": "Consumer Affairs Victoria: inspect properties before you buy",
+        "url": "https://www.consumer.vic.gov.au/housing/buying-and-selling-property/buying-property/inspect-properties-before-you-buy",
+        "checkedDate": "2026-10-18"
+      },
+      {
+        "title": "Building and Plumbing Commission: drainage work",
+        "url": "https://www.bpc.vic.gov.au/plumbers/plumber-classes-and-categories/drainage-work",
+        "checkedDate": "2026-10-18"
+      },
+      {
+        "title": "Consumer Affairs Victoria: getting quotes",
+        "url": "https://www.consumer.vic.gov.au/housing/building-and-renovating/plan-and-manage-your-building-project/getting-quotes",
+        "checkedDate": "2026-10-18"
+      },
+      {
+        "title": "Before You Dig Australia: guide to free utility plans",
+        "url": "https://www.byda.com.au/before-you-dig/guide-to-free-plans/",
+        "checkedDate": "2026-10-18"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Define the buying question rather than ordering a generic all-clear",
+        "sourceUrls": [
+          "https://www.consumer.vic.gov.au/housing/buying-and-selling-property/buying-property/inspect-properties-before-you-buy"
+        ],
+        "paragraphs": [
+          "A property purchase can bring several inspections into a short decision window. Before adding drainage inspection to the list, identify what you need to understand: the accessible sewer condition, a disclosed blockage history, an uncertain drain route or another specific concern. Consumer Affairs Victoria recommends considering professional property inspections before signing a contract, but a drainage assessment is a defined specialist scope, not an automatic substitute for building, pest or legal advice. This guide explains how to commission that scope. It does not interpret contract conditions, recommend whether to buy or promise that an inspection will reveal every hidden defect.",
+          "Give the provider the address, property type and the decision deadline you have been advised to work to. State whether the inspection is for you as a prospective buyer and whether access has been authorised. Do not assume an agent's general invitation to an open inspection permits invasive work, equipment access or opening drainage fittings. Ask what the provider needs to confirm before offering a visit. If your concern comes from a seller's document, provide the actual document rather than a paraphrase. A focused enquiry can distinguish a question that an accessible drainage assessment may answer from one that needs records, another professional or a different level of investigation."
+        ]
+      },
+      {
+        "heading": "Agree on access before treating a booking as a completed inspection",
+        "sourceUrls": [
+          "https://www.consumer.vic.gov.au/housing/buying-and-selling-property/buying-property/inspect-properties-before-you-buy",
+          "https://www.bpc.vic.gov.au/plumbers/plumber-classes-and-categories/drainage-work"
+        ],
+        "paragraphs": [
+          "Inspection capability depends partly on what can safely and lawfully be reached. Ask the provider to explain the proposed access and coordinate it through the appropriate property contact. A camera inspection may be limited by available entry points, obstructions or the arrangement of branches. The existence of one visible fitting does not establish that every section can be inspected from it. Do not ask the assessor to enter a neighbour's property, remove fixed finishes or carry out destructive investigation without the required agreement. Access restrictions should be identified before the visit where possible, and recorded if they become apparent on site.",
+          "Confirm whether occupants will be present, whether fixtures can be used for agreed professional checks and whether shared-property access needs coordination. In an apartment or multi-dwelling property, a drain may serve more than the unit being considered. Do not assume a private-unit inspection includes all common infrastructure. Ask which person is responsible for obtaining permission and what happens if access is refused or unavailable on the day. A visit that cannot reach the relevant section may still produce useful observations, but it should not be described as a complete inspection of that section. The buyer needs to see the limitation clearly before using the report in a decision."
+        ]
+      },
+      {
+        "heading": "Specify the deliverable as well as the equipment",
+        "sourceUrls": [
+          "https://www.consumer.vic.gov.au/housing/building-and-renovating/plan-and-manage-your-building-project/getting-quotes"
+        ],
+        "paragraphs": [
+          "A quote that names a drain camera does not fully describe the information you will receive. Ask whether the agreed deliverable includes a written summary, identified inspected sections, available images or video, observed findings and explicit limitations. Clarify whether a location assessment is included or whether the camera examination is a different task. Avoid assuming that equipment capability guarantees a particular finding. Consumer Affairs Victoria's quoting guidance is useful here because comparing clear scopes is more meaningful than comparing the lowest headline price for an unspecified inspection. Ask how any proposed additional investigation would be authorised.",
+          "Request an explanation that connects observations to the assessed drain rather than a collection of unlabelled images. A buyer should be able to understand which section a finding concerns and whether it was directly observed or inferred. If a defect is suspected but not confirmed, the wording should preserve that distinction. A recommendation to investigate further is not a confirmed repair scope. Likewise, the absence of an observed problem in accessible footage is not proof that unviewed branches are sound. Set these expectations before booking so the resulting report can be used for an informed discussion with your advisers rather than becoming another ambiguous document in the purchase file."
+        ]
+      },
+      {
+        "heading": "Keep records, physical position and condition as separate evidence",
+        "sourceUrls": [
+          "https://www.byda.com.au/before-you-dig/guide-to-free-plans/"
+        ],
+        "paragraphs": [
+          "Existing drainage plans can help frame an inspection, but they should be compared with what is actually accessible at the property. Before You Dig Australia explains that utility plans indicate infrastructure presence rather than exact location. A marked pipe on a plan does not, by itself, establish its physical condition or confirm that every private branch is shown. Conversely, footage of an internal section does not automatically locate all surrounding utilities or settle easement questions. Ask the provider which type of evidence supports each conclusion. This distinction matters if you are also considering future building or landscaping work.",
+          "Give the assessor relevant renovation information, previous drainage reports and disclosed repairs if available. Label documents by origin and date, and do not assume an old report describes the current arrangement. If records are missing, state that clearly rather than asking the inspector to certify a history that cannot be verified. The inspection may identify a reason to request more information from the seller, authority or another adviser. It cannot establish every fact about undocumented work from a limited view. Keeping each evidence type separate makes the report stronger: observations describe condition at the visit, plans describe recorded arrangements, and unanswered history remains a question rather than a manufactured conclusion."
+        ]
+      },
+      {
+        "heading": "Do not confuse a buyer's assessment with regulatory approval",
+        "sourceUrls": [
+          "https://www.bpc.vic.gov.au/plumbers/plumber-classes-and-categories/drainage-work",
+          "https://www.consumer.vic.gov.au/housing/buying-and-selling-property/buying-property/inspect-properties-before-you-buy"
+        ],
+        "paragraphs": [
+          "The Building and Plumbing Commission describes regulated drainage work and associated requirements, but a commissioned buyer's inspection is not automatically a regulator inspection or approval of every past installation. Ask the provider what service is being offered and which conclusions it can support. Do not request a sweeping compliance statement if the relevant design, records or concealed installation cannot be assessed within the scope. A report can be valuable without pretending to answer matters outside its evidence. If a concern about past work arises, ask the appropriate adviser or regulator what further process may be relevant.",
+          "Keep purchasing and contract decisions with your qualified advisers. An inspector can explain observed drainage issues and recommended technical next steps, while a conveyancer or solicitor can advise on the contractual implications. Do not treat an estimate of potential repair work as a guaranteed final cost or an entitlement to a particular price reduction. Conditions may need further investigation before a scope can be priced. The report should help you ask better questions, not replace the whole due-diligence process. If the available inspection cannot be completed in the time remaining, tell your advisers promptly rather than treating a booked future visit as evidence already obtained."
+        ]
+      },
+      {
+        "heading": "Use the outcome without overlooking its limits",
+        "sourceUrls": [
+          "https://www.consumer.vic.gov.au/housing/buying-and-selling-property/buying-property/inspect-properties-before-you-buy",
+          "https://www.consumer.vic.gov.au/housing/building-and-renovating/plan-and-manage-your-building-project/getting-quotes"
+        ],
+        "paragraphs": [
+          "When the report arrives, identify three categories: assessed findings, recommended next steps and exclusions. Check whether the initial buying question was answered and ask for clarification if technical wording obscures the result. If the report recommends another investigation, establish what decision that work would inform. Avoid treating every recommendation as an urgent repair or dismissing every limitation as routine boilerplate. A section that could not be reached may matter to your specific plans. Read the report alongside other property information and share it with the relevant advisers, without editing out uncertainty to make the conclusion appear more decisive.",
+          "For a Melbourne pre-purchase drainage enquiry, contact Grade A Plumbing on (02) 5837 5457 or email support@gradeaplumbing.store. Explain the property, authorised access, relevant concerns and the assessment deadline, then confirm availability and scope. No general guide can guarantee the future performance of concealed drainage or replace an agreed inspection. The useful objective is narrower and more practical: understand what was examined, what the evidence shows now and what still needs an answer before you rely on it. That approach supports a more informed purchase discussion without promising certainty that the inspection cannot genuinely provide."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does a building inspection automatically include a drain camera inspection?",
+        "answer": "Do not assume so. Check the actual inspection agreement and arrange a distinct drainage scope if required."
+      },
+      {
+        "question": "Can a clear camera view guarantee no future blockage?",
+        "answer": "No. Findings relate to the sections and conditions assessed. Future performance and unviewed branches are not established by an accessible camera view alone."
+      }
+    ],
+    "publishedDate": "2026-12-12",
+    "updatedDate": "2026-12-12"
   }
 ]

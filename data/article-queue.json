@@ -7274,7 +7274,7 @@
     "releasedDate": "2026-12-11"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "pre purchase drainage inspection scope",
     "review": {
@@ -7400,7 +7400,8 @@
           "answer": "No. Findings relate to the sections and conditions assessed. Future performance and unviewed branches are not established by an accessible camera view alone."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-12"
   },
   {
     "status": "ready",
