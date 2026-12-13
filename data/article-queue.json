@@ -7404,7 +7404,7 @@
     "releasedDate": "2026-12-12"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "accommodation plumbing fault reporting",
     "review": {
@@ -7524,7 +7524,8 @@
       "locationSlugs": [
         "melbourne"
       ]
-    }
+    },
+    "releasedDate": "2026-12-13"
   },
   {
     "status": "ready",
