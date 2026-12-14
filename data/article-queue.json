@@ -7528,7 +7528,7 @@
     "releasedDate": "2026-12-13"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "discoloured water after water works",
     "review": {
@@ -7641,7 +7641,8 @@
           "answer": "No. A photograph is an observation, not a safety assessment. Follow current advice from your water retailer and relevant authorities."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-14"
   },
   {
     "status": "ready",
