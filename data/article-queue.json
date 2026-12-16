@@ -7645,7 +7645,7 @@
     "releasedDate": "2026-12-14"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "pull out kitchen mixer replacement compatibility",
     "review": {
@@ -7757,7 +7757,8 @@
           "answer": "Do not modify the installed arrangement or pull harder as a repair attempt. Report the symptom with the model and installation details so the appropriate professional can assess it."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-16"
   },
   {
     "status": "ready",
