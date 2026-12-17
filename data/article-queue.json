@@ -7761,7 +7761,7 @@
     "releasedDate": "2026-12-16"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "sewer repair excavation reinstatement scope",
     "review": {
@@ -7884,7 +7884,8 @@
           "answer": "Follow the responsible contractor's instructions for the actual surface and stage. Underground completion does not by itself establish that a temporary or reinstated surface is ready for vehicles."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-17"
   },
   {
     "status": "ready",
