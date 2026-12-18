@@ -1683,5 +1683,20 @@
     "recordedAt": "2026-12-17T02:09:11.283Z",
     "slug": "sewer-repair-excavation-reinstatement-scope",
     "url": "https://melbourne.gradeaplumbing.store/blog/sewer-repair-excavation-reinstatement-scope/"
+  },
+  {
+    "date": "2026-12-18",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-18T01:19:06.186Z",
+    "slug": "business-water-use-baseline-leak-enquiry",
+    "words": 1217,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-19",
+      "reviewer": "AI editorial source review; not a licensed practitioner or site inspection",
+      "notes": "Original commercial planning guidance. Specific source-supported summaries are cited in sections; remaining workflow suggestions are editorial guidance, not compliance findings. No invented business claims, site diagnoses, prices or response times. Primary pages checked 18–19 October 2026."
+    }
   }
 ]

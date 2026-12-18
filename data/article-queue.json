@@ -7888,7 +7888,7 @@
     "releasedDate": "2026-12-17"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "business water use baseline leak enquiry",
     "review": {
@@ -8007,7 +8007,8 @@
       "locationSlugs": [
         "melbourne"
       ]
-    }
+    },
+    "releasedDate": "2026-12-18"
   },
   {
     "status": "ready",

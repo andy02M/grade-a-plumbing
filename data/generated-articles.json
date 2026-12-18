@@ -7182,5 +7182,117 @@
     ],
     "publishedDate": "2026-12-17",
     "updatedDate": "2026-12-17"
+  },
+  {
+    "title": "Business Water-Use Baselines: Turn an Unusual Pattern into a Focused Leak Enquiry",
+    "slug": "business-water-use-baseline-leak-enquiry",
+    "metaTitle": "Business Water-Use Baselines and Leak Enquiries | Grade A Plumbing",
+    "metaDescription": "Build a business water-use baseline around operating activity, meter coverage and comparable periods before treating an unusual pattern as proof of a leak.",
+    "excerpt": "Separate changing business activity from unexplained water use and give an assessor a clear evidence package instead of an assumed diagnosis.",
+    "relatedServices": [
+      "commercial-plumbing",
+      "burst-pipe-repair"
+    ],
+    "relatedArticles": [
+      "higher-water-bill-billing-questions-possible-plumbing-leaks"
+    ],
+    "sources": [
+      {
+        "title": "Yarra Valley Water: business smart water monitoring",
+        "url": "https://www.yvw.com.au/news-room/melbourne-businesses-save-70-million-litres-through-smart-water-monitoring",
+        "checkedDate": "2026-10-18"
+      },
+      {
+        "title": "Yarra Valley Water: Business Customer Charter",
+        "url": "https://www.yvw.com.au/about-us/customer-charter/business-customer-charter-full-version",
+        "checkedDate": "2026-10-18"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A baseline describes normal operation, not a universal target",
+        "paragraphs": [
+          "A business water-use baseline is a reference for its own operations. It helps answer whether a new pattern is unusual after allowing for the way the premises is used. It is not a target borrowed from another site, and it does not prove that any difference is a leak. A useful baseline connects consumption with activity and explains the limits of the available data.",
+          "Start with the question you need to answer. Are you investigating an unexplained overnight pattern, comparing use before and after equipment changes or checking why consumption increased during a busy period? These are different enquiries. Defining the question first helps avoid collecting a large spreadsheet that cannot distinguish a changed business activity from a plumbing issue.",
+          "Yarra Valley Water describes business water monitoring as a way to make use patterns visible and help identify leaks and improvement opportunities. Its published examples are evidence of the approach, not a savings forecast for your premises. Access, eligibility and current programme arrangements need confirmation with the relevant provider rather than being assumed from a case study."
+        ],
+        "sourceUrls": [
+          "https://www.yvw.com.au/news-room/melbourne-businesses-save-70-million-litres-through-smart-water-monitoring"
+        ]
+      },
+      {
+        "heading": "Establish what the meter and records actually cover",
+        "paragraphs": [
+          "Identify whether the available meter data relates to the whole property, one tenancy or a particular process. A building account may include several occupiers, irrigation or shared amenities. Without that context, an apparent change can be wrongly attributed to a single business. Ask the property manager or water retailer to clarify the coverage when it is uncertain.",
+          "Record the units and time interval for each data source. A billing period, daily monitoring series and equipment counter cannot simply be placed side by side without understanding what they measure. Keep original readings and note where data is estimated, incomplete or corrected. Do not erase an unusual value merely because it does not fit the expected pattern.",
+          "Yarra Valley Water's Business Customer Charter describes metering, customer account information and pathways for questions about readings. Use your own retailer's current information for the premises. A billing or meter question may need utility clarification before a private plumbing assessment can make sense of the record; the plumber should not be asked to validate a retailer's account calculation without the necessary information."
+        ],
+        "sourceUrls": [
+          "https://www.yvw.com.au/about-us/customer-charter/business-customer-charter-full-version"
+        ]
+      },
+      {
+        "heading": "Connect consumption with the activities that drive it",
+        "paragraphs": [
+          "Choose activity measures relevant to the business. An office may track occupied working days, an accommodation property occupied rooms and a laundry completed machine cycles. The measure does not need to be sophisticated, but it should help explain why water use changes. Avoid collecting individual staff or customer information when aggregated operating data will answer the question.",
+          "Note holidays, temporary closures, cleaning changes and new equipment alongside the readings. A period with reduced customer activity may still have substantial cleaning or maintenance use. A busy period can include a different mix of tasks rather than simply more of the same work. These context notes help an assessor avoid treating every outlier as a hidden plumbing failure.",
+          "Use comparable periods where possible and clearly state the limits of comparisons that are not like-for-like. A summer irrigation period should not automatically be measured against a winter closure. If the baseline is new, say that it is provisional. A small but well-described dataset is more useful than a confident annual forecast built on a few unusual days.",
+          "A practical example is a site whose water use falls during a closure but does not fall as much as expected. The useful question is what continued operating during that period and which meter captured it. Comparing the recorded activity with the data is more informative than declaring that any remaining consumption must be leakage."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Look at patterns without turning them into a diagnosis",
+        "paragraphs": [
+          "An unexplained continuous pattern outside trading hours may deserve investigation, but it does not identify the cause on its own. Some equipment, cleaning routines or shared services may operate when the main business is closed. Ask the relevant people to confirm what normally runs before labelling the pattern a leak.",
+          "Compare the start of a change with known events. Equipment replacement, a changed tenancy arrangement or altered operating hours can provide useful clues. Correlation still does not prove causation. Keep the observation and the hypothesis in separate columns so that a later report can confirm, revise or reject the initial idea without losing the original evidence.",
+          "Do not create a test by shutting down essential equipment or operating unfamiliar valves. Avoid restricted plant areas and leave electrical, gas and plumbing adjustments to appropriate practitioners. Where a safe observation can be made during normal operation, record it. A suspected active leak causing damage or unsafe conditions needs an appropriate immediate response rather than waiting for the baseline exercise to finish."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Prepare a leak enquiry that narrows the investigation",
+        "paragraphs": [
+          "Summarise the concern in a short statement with dates and the affected meter or area. Attach the relevant data extract, operating context and any safely observed symptoms. Explain which potential explanations have been checked with staff or the property manager and which remain uncertain. Do not declare a concealed pipe failure when the only evidence is a change in aggregate consumption.",
+          "Ask what an initial assessment can reasonably establish and what access or records would improve it. Some enquiries may need a staged investigation or specialist equipment; others may begin with a more straightforward inspection. The appropriate method depends on the actual question and site. Request the purpose and limits of a proposed test before assuming the most elaborate option is the best.",
+          "Define the business authorisation and disruption constraints. If investigation may affect shared services or equipment, arrange the relevant approvals first. Ask how findings will be reported and how any repair recommendation will be scoped separately. A fee for investigation should not be confused with a guaranteed diagnosis or an included repair of every possible cause."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Verify the outcome against comparable operation",
+        "paragraphs": [
+          "After an identified issue is addressed, compare the relevant pattern using the same measurement basis where practical. Record the repair date and any simultaneous changes in operation. A lower bill alone may be difficult to interpret if the number of occupants, billing duration or business activity changed at the same time.",
+          "If a monitoring alert has been used, ask how its threshold should be reviewed after the operating pattern changes. An alert is a prompt to investigate, not a technical conclusion. Too broad a threshold can miss changes, while one based on an unusually quiet week may generate repeated notices during normal trading. The appropriate setup needs the actual premises and monitoring arrangement.",
+          "Retain the investigation and repair reports with the baseline notes. If the pattern persists, provide the updated evidence rather than assuming the first contractor failed or commissioning the same work without context. A clear record of what was assessed and what remains uncertain supports a more focused next step and avoids treating the monitoring system as a substitute for professional assessment."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Use the baseline to support a sensible next decision",
+        "paragraphs": [
+          "Begin with data already available and an understandable activity record. The aim is not to buy monitoring equipment before defining the problem, or to promise savings from a spreadsheet. It is to make an unusual pattern explainable enough that the right party can respond: the utility, building manager, equipment supplier or plumbing practitioner.",
+          "To discuss a business plumbing assessment, contact Grade A Plumbing on (02) 5837 5457 or support@gradeaplumbing.store. Include the premises suburb, meter coverage if known and the specific pattern causing concern. Confirm availability, investigation scope and pricing. The Melbourne homepage and commercial plumbing page provide related enquiry information; no leak location, savings result or repair outcome is guaranteed by this guide."
+        ],
+        "sourceUrls": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does overnight water use prove a business has a leak?",
+        "answer": "No. Check legitimate equipment, cleaning and shared-service use, then discuss unexplained patterns with the appropriate utility, property contact or practitioner."
+      },
+      {
+        "question": "Should we compare only the total bill before and after a repair?",
+        "answer": "Compare water-use data on a consistent basis and note operating changes. Billing duration, activity and other factors can affect the total independently of the repair."
+      }
+    ],
+    "author": "Grade A Plumbing",
+    "status": "published",
+    "locationSlugs": [
+      "melbourne"
+    ],
+    "publishedDate": "2026-12-18",
+    "updatedDate": "2026-12-18"
   }
 ]
