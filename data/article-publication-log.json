@@ -1705,5 +1705,20 @@
     "recordedAt": "2026-12-18T01:20:34.203Z",
     "slug": "business-water-use-baseline-leak-enquiry",
     "url": "https://melbourne.gradeaplumbing.store/blog/business-water-use-baseline-leak-enquiry/"
+  },
+  {
+    "date": "2026-12-19",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-19T01:07:29.746Z",
+    "slug": "plumbing-quote-changes-revised-scope",
+    "words": 1225,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-10-19",
+      "reviewer": "AI editorial review in this chat; not a licensed plumbing inspection",
+      "notes": "Original customer guide reviewed for source relevance, distinct intent and practical usefulness on 19 October 2026. Official references support the cited sections; illustrative scenarios and planning suggestions are editorial, not reported jobs. No DIY technical procedures, invented credentials, prices or response promises. AI editorial review is not a licensed inspection."
+    }
   }
 ]

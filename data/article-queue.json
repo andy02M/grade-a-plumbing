@@ -8011,7 +8011,7 @@
     "releasedDate": "2026-12-18"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-10-19",
     "targetKeyword": "plumbing quote change scope",
     "review": {
@@ -8125,6 +8125,7 @@
           "answer": "Keep enquiries, requests for information and acceptance distinct. Confirm the approval process and retain a clear record of the decision."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-19"
   }
 ]
