@@ -1727,5 +1727,20 @@
     "recordedAt": "2026-12-19T01:08:35.088Z",
     "slug": "plumbing-quote-changes-revised-scope",
     "url": "https://melbourne.gradeaplumbing.store/blog/plumbing-quote-changes-revised-scope/"
+  },
+  {
+    "date": "2026-12-20",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-20T08:42:38.520Z",
+    "slug": "basin-pop-up-waste-replacement-overflow-compatibility",
+    "words": 1315,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-13",
+      "reviewer": "AI editorial review in this chat; not a licensed plumbing inspection",
+      "notes": "Original household decision guide. Relevant primary manufacturer/regulator sources read on 13 December 2026; cited sections distinguish source facts from original planning questions. No invented business credentials, jobs, prices, response promises or DIY installation procedure."
+    }
   }
 ]
