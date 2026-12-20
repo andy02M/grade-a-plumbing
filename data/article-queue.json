@@ -11585,5 +11585,253 @@
         }
       ]
     }
+  },
+  {
+    "status": "ready",
+    "availableFrom": "2026-12-14",
+    "targetKeyword": "private water supply pipe route before paving",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-14",
+      "reviewer": "AI editorial review in this chat; not a licensed plumbing inspection",
+      "notes": "Official primary sources read 14 December 2026. Original planning guidance; no excavation procedure, universal depth/clearance, pipe-condition prediction or claim all private assets are mapped."
+    },
+    "article": {
+      "title": "Before New Paving: Establish the Private Water-Supply Route and Access",
+      "slug": "private-water-supply-route-before-paving-landscaping",
+      "metaTitle": "Private Water Supply Before Paving | Grade A Plumbing",
+      "metaDescription": "Coordinate new paving with reliable water-service information, utility enquiries and private-pipe assessment before committing to a finished landscape.",
+      "author": "Grade A Plumbing",
+      "status": "draft",
+      "excerpt": "Understand what service information is known and what remains to be assessed before a paving project covers an uncertain private water-supply route.",
+      "locationSlugs": [
+        "melbourne"
+      ],
+      "relatedServices": [
+        "burst-pipe-repair"
+      ],
+      "relatedArticles": [
+        "planning-work-near-drainage-easement-property-facts"
+      ],
+      "sources": [
+        {
+          "title": "Before You Dig Australia: obtaining utility information",
+          "url": "https://www.byda.com.au/wp-content/uploads/2026/04/How-to-get-free-plans-Tri-Fold-Brochure.pdf",
+          "checkedDate": "2026-12-14"
+        },
+        {
+          "title": "Yarra Valley Water: meter/service responsibility boundaries",
+          "url": "https://www.yvw.com.au/help-advice/water-meters",
+          "checkedDate": "2026-12-14"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A landscape drawing needs service information",
+          "paragraphs": [
+            "A paving project can look ready because its levels, colours and borders have been chosen while the private water service remains poorly documented. Before committing to excavation or fixed surfaces, ask what is actually known about that service and who resolves uncertainty. This guide concerns coordinating private supply information with a landscape project. It is not an excavation method or a guarantee of pipe location. Do not expose a service yourself to improve the evidence for an initial enquiry.",
+            "Give the providers the actual work area, including any planned change in level or fixed construction. Replacing loose pavers and installing a substantial permanent feature should not be treated as identical proposals. Show each affected contractor the same current drawing. A visible meter and an outdoor tap do not establish that the pipe follows a straight line between them. A plan can record that the route needs confirmation without disguising an estimate as verified infrastructure."
+          ],
+          "sourceUrls": []
+        },
+        {
+          "heading": "Use utility information within its limits",
+          "paragraphs": [
+            "Before You Dig Australia's official brochure describes obtaining underground utility information before ground is broken, including projects on private property. Use its current process and the instructions supplied for the actual project. This is an information step, not permission to excavate or proof that every private installation is represented. If an owner's response or drawing is unclear, seek clarification through the stated contact rather than interpreting it by guesswork.",
+            "Keep the enquiry confirmation and relevant owner responses with the project file. If the proposed area changes, ask whether information needs updating instead of extending the original enquiry beyond its scope. The homeowner should not be expected to decide technical symbols or safe work methods. Where private information is missing, ask the appropriate provider about additional assessment. Utility information and a complete site-specific understanding are different things, and neither should be described as the other simply because the landscape programme is ready to start."
+          ],
+          "sourceUrls": [
+            "https://www.byda.com.au/wp-content/uploads/2026/04/How-to-get-free-plans-Tri-Fold-Brochure.pdf"
+          ]
+        },
+        {
+          "heading": "Separate ownership, route and condition",
+          "paragraphs": [
+            "Yarra Valley Water's meter information describes responsibility boundaries and exceptions. Ask your actual retailer how its policy applies at the property. Do not assume every pipe on one side of a fence is private or that every fitting near a meter belongs to the same party. A shared supply, private main or unusual meter position can affect the question and who can approve work.",
+            "Ownership does not pinpoint a pipe's route, and a suspected route does not establish its condition. An old plan may remain useful while needing confirmation after later alterations. Keep each conclusion attached to its evidence. This avoids asking a private plumber to alter utility equipment or expecting a retailer to certify private pipework outside the described scope. If more than one party is involved, nominate a project contact to collect the answers without rewriting them as a broader assurance than anyone supplied."
+          ],
+          "sourceUrls": [
+            "https://www.yvw.com.au/help-advice/water-meters"
+          ]
+        },
+        {
+          "heading": "Show the evidence without making it stronger",
+          "paragraphs": [
+            "Gather available installation documents, earlier plumbing invoices and photographs from previous authorised work. Say where each came from and whether the property has changed since it was produced. A previous owner's sketch can offer context while remaining unverified. Do not redraw its line more confidently merely to make the new plan look complete. The assessor needs the difference between documented information, observation and inference.",
+            "Mention actual earlier repairs without assuming they renewed the whole service. A note about one repaired section does not prove the remaining route or material. Photographs may identify surrounding context but should not become measured infrastructure data without appropriate interpretation. Do not dig, probe or remove a fixed surface to gather more detail for the first conversation. Ask which professional assessment or specialist input is necessary before dependent landscape decisions proceed."
+          ],
+          "sourceUrls": []
+        },
+        {
+          "heading": "Ask why any pipe work is proposed",
+          "paragraphs": [
+            "New paving may be a convenient point to consider private pipework, but it is not proof that an existing service is defective. Request the finding behind any repair, protection or relocation recommendation. Keep an observed fault separate from an optional preventive proposal considered while access is available. If replacement is suggested, ask which section is included and what remains outside the assessment.",
+            "The burst-pipe-repair service is relevant where damaged or leaking supply pipework genuinely needs attention. It does not establish that every older pipe under a proposed path needs renewing. Ask whether investigation comes first and whether a landscape revision offers another practical option. The decision should connect evidence, project needs and responsibilities. A reasonable concern about future access should not become an unsupported prediction that an unseen pipe will fail, nor a reason to approve unspecified alterations without an understood scope."
+          ],
+          "sourceUrls": []
+        },
+        {
+          "heading": "Coordinate future access and current revisions",
+          "paragraphs": [
+            "Ask which service points must remain accessible and how the proposed finished area accommodates them. Do not adopt a clearance from another product or property. Requirements need to come from the actual asset owner, installed arrangement and relevant professionals. A removable-looking paving piece is not automatically the agreed access solution. Avoid concealing an item after installation because it interrupts a preferred appearance.",
+            "Coordinate that advice with the person choosing levels, edging, planting and fixed structures. Record accepted interfaces on the current plan and review later changes with affected providers. A contractor should not discover a revised layout only on arrival. The practical objective is a named responsibility for confirming access and resolving conflicts, not a promise that all future maintenance will be effortless. This is especially useful when several trades hold separate scopes and nobody would otherwise check the boundary between them.",
+            "Mark up the paving plan where a joint, valve or access point would sit relative to the finished surface. Ask the landscape contractor to show which pavers could be lifted and where a repair would require cutting a continuous slab. Keep this beside the plumber’s sketch so the two teams can compare the same layout. If a revised design puts a fixed step over an access point, flag it before the step is built."
+          ],
+          "sourceUrls": []
+        },
+        {
+          "heading": "Plan for an unexpected service",
+          "paragraphs": [
+            "Ask how an unidentified service or conflicting record will be escalated during the work. The actual contractor and asset owner must guide safe procedures; this article supplies none. A homeowner should not be asked to identify a pipe by touching it, disturbing it or seeing which appliance stops when it moves. An unexpected finding needs appropriate assessment before a decision to alter it.",
+            "Agree who can authorise further investigation and who communicates the effect on the programme. Where repair or relocation becomes necessary, define restoration responsibility as part of the revised scope. One provider should not leave a surface expecting another to reinstate it without agreement. Keep the discovery, recommendation and accepted work distinct. An unfinished investigation is not a completed repair, and a completed plumbing task does not automatically settle every landscaping or asset-owner requirement."
+          ],
+          "sourceUrls": []
+        },
+        {
+          "heading": "Keep a useful final record",
+          "paragraphs": [
+            "Retain the relevant plans, actual findings, completed-work description and asset-owner correspondence. Identify what was retained as well as what changed. If the route was not fully established, leave that limitation visible instead of labelling the garden mapped. A simplified line can be convenient for future conversations, but it should point to the evidence and its limits. A photograph of finished paving does not replace the service documents used during the project.",
+            "Contact Grade A Plumbing on (02) 5837 5457 or support@gradeaplumbing.store to discuss a defined private plumbing assessment and confirm available scope. Include suburb, proposed work area and information already held. Utility or specialist locating advice may be needed separately. A good starting point is a landscape decision informed by reliable service information, not a finished design used as a reason to ignore an unresolved water-service question."
+          ],
+          "sourceUrls": []
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does a utility information request identify every private water pipe?",
+          "answer": "No such guarantee is given here. Use the actual owner responses and ask what additional assessment is needed for private or unclear services."
+        },
+        {
+          "question": "Must every pipe beneath new paving be replaced?",
+          "answer": "No. Ask what finding supports any repair or relocation proposal and distinguish optional preventive work from an observed fault."
+        }
+      ]
+    }
+  },
+  {
+    "status": "ready",
+    "availableFrom": "2026-12-14",
+    "targetKeyword": "greywater garden diversion feasibility",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-14",
+      "reviewer": "AI editorial source review; not water-quality certification",
+      "notes": "Official health/reuse guidance read; no DIY device, treatment procedure, universal approval claim or guaranteed water saving."
+    },
+    "article": {
+      "title": "Greywater for the Garden: Assess the Source, Receiving Area and Ongoing Work First",
+      "slug": "greywater-garden-source-receiving-area-feasibility",
+      "metaTitle": "Greywater Garden Feasibility | Grade A Plumbing",
+      "metaDescription": "Assess a greywater garden proposal before buying a device. Separate source water, receiving-area suitability, plumbing scope and ongoing maintenance responsibilities.",
+      "excerpt": "A useful greywater decision considers the household source, the actual garden and who will manage the arrangement after installation.",
+      "author": "Grade A Plumbing",
+      "status": "draft",
+      "locationSlugs": [
+        "melbourne"
+      ],
+      "relatedServices": [
+        "sewer-repairs"
+      ],
+      "relatedArticles": [
+        "onsite-wastewater-system-owner-handover-records"
+      ],
+      "sources": [
+        {
+          "title": "Better Health Channel: greywater recycling water at home",
+          "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/greywater-recycling-water-at-home",
+          "checkedDate": "2026-12-14"
+        },
+        {
+          "title": "YourHome: wastewater reuse",
+          "url": "https://www.yourhome.gov.au/water/wastewater-reuse",
+          "checkedDate": "2026-12-14"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Start with the intended use, not a diversion gadget",
+          "paragraphs": [
+            "Greywater reuse is a proposal about water quality, household activity and a receiving area, not simply finding a spare hose. Better Health Channel advises consulting a licensed plumber before altering household plumbing. YourHome distinguishes wastewater sources and explains that reuse opportunities and regulation vary by location. This guide helps assess a garden-diversion proposal before buying equipment. It does not authorise a connection, prescribe treatment or tell a homeowner how to modify a waste pipe. The appropriate arrangement must follow the actual property, intended use and current requirements.",
+            "Describe the objective plainly: reducing drinking-water use for a particular garden area, for example, rather than promising a fixed saving. A supplier's estimate may depend on household activity and suitable seasonal demand. It is not measured performance for your home. Identify who will use and maintain the arrangement and whether the property is rented, shared or managed. These facts can affect access and decision-making. Do not purchase a device on the assumption that its small size removes every plumbing, approval or ongoing-management question."
+          ],
+          "sourceUrls": [
+            "https://www.betterhealth.vic.gov.au/health/HealthyLiving/greywater-recycling-water-at-home"
+          ]
+        },
+        {
+          "heading": "Keep water sources and treatment claims distinct",
+          "paragraphs": [
+            "Water from different household activities should not be assumed interchangeable. YourHome identifies particular concerns with kitchen and dishwasher wastewater and distinguishes untreated diversion from treated reuse. Ask the appropriate adviser to identify the proposed source, intended destination and required protection. Do not apply a product's claim about one source to every waste stream. This guide gives no household treatment recipe or permission to store untreated water. A sales label such as recycled water does not establish suitability for every garden, indoor use or level of contact.",
+            "If an existing arrangement is inherited, explain what is known and what remains uncertain. A purple-looking pipe, old hose or former owner's description does not prove the system's source, treatment or approval. Obtain relevant records and arrange assessment before relying on it. Do not taste water or handle wastewater to identify it. Keep drinking-water and reused-water questions separate: a plumbing connection that delivers flow is not itself evidence of water-quality suitability. Ask which professional or authority addresses each part of the proposal."
+          ],
+          "sourceUrls": [
+            "https://www.yourhome.gov.au/water/wastewater-reuse"
+          ]
+        },
+        {
+          "heading": "Consider the receiving garden and people who use it",
+          "paragraphs": [
+            "The proposed area matters as much as the available household source. Explain the garden use, nearby play areas, access paths, pets and any produce grown there. Seek site-specific advice rather than applying water wherever a hose can reach. Better Health Channel discusses health risks and precautions associated with untreated greywater. A garden that can accept ordinary rainfall is not automatically suitable for a particular reuse arrangement. This article does not determine soil suitability, irrigation design or the safety of water contact at an individual property.",
+            "Describe observed pooling, runoff or odour if the existing arrangement has those symptoms. Do not compensate by moving the discharge toward another property or public drain. Explain seasonal conditions and whether the garden may need little water at times when household wastewater continues. The professional assessment should consider that mismatch rather than assuming every litre can always be used beneficially. A proposal needs an understood alternative path and operating boundaries, not a permanent expectation that the garden will absorb whatever the household produces."
+          ],
+          "sourceUrls": [
+            "https://www.betterhealth.vic.gov.au/health/HealthyLiving/greywater-recycling-water-at-home"
+          ]
+        },
+        {
+          "heading": "Do not turn a planning enquiry into DIY plumbing",
+          "paragraphs": [
+            "Leave waste-pipe modification, connection selection and protective arrangements to the relevant professional scope. A demonstration online may omit the installation conditions and local requirements that matter at your property. Do not disconnect a washing-machine outlet, insert a homemade diverter or repurpose a rainwater tank to test the concept. Ask what a proper assessment needs before equipment is ordered. If a device is proposed, identify the exact model and applicable instructions rather than relying on a broad product family or a photograph.",
+            "Where the arrangement changes an existing sewer connection, ask the practitioner what work and documentation are involved. The related sewer service information provides context for that connection question; it is not certification of a greywater product or a promise that every reuse system is serviced. Identify any council, health or other advice required for the actual proposal. Do not interpret a generic webpage as personal approval. Current requirements should be checked for the location and arrangement, particularly when storage, treatment or indoor reuse is contemplated."
+          ],
+          "sourceUrls": [
+            "https://www.yourhome.gov.au/water/wastewater-reuse"
+          ]
+        },
+        {
+          "heading": "Compare the ongoing task with the expected benefit",
+          "paragraphs": [
+            "A reuse arrangement can add maintenance, user instructions and decisions about when it should not operate. Ask who undertakes each task and which are suitable for household users. Do not assume a filter makes every source safe or that maintenance can wait until a visible blockage appears. Obtain model-specific guidance from the appropriate provider. Keep the intended benefit proportionate to the actual proposal: a supplier's broad environmental message does not establish your household's saving, ongoing cost or capacity to manage the system.",
+            "Discuss what happens when occupants change, the garden is altered or the nominated maintainer is away. A system understood by one enthusiast may become an unexplained accessory for the next tenant or owner. Ask how the arrangement can be described and handed over clearly. If a reminder or consumable replacement is required, identify its basis rather than inventing an interval from another product. The purpose is not to accumulate paperwork; it is to make ordinary operation and professional service boundaries understandable for the people who will actually live with the installation.",
+            "Include a month when the garden needs little or no irrigation in the feasibility discussion. Ask the designer what the household would do with the wastewater during that period and who would explain the approved arrangement at handover. A plan based entirely on summer demand misses that part of the year."
+          ],
+          "sourceUrls": [
+            "https://www.betterhealth.vic.gov.au/health/HealthyLiving/greywater-recycling-water-at-home"
+          ]
+        },
+        {
+          "heading": "Define the assessment and installation handovers",
+          "paragraphs": [
+            "Before attendance, state whether the request is feasibility advice, inspection of an inherited arrangement or a defined alteration already designed. Clarify what the visit can establish and which questions may require another specialist. A visual assessment is not necessarily a treatment-performance test or whole-site approval. If additional investigation is proposed, ask what decision it would inform. Keep the design, purchase and installation stages connected without assuming that paying for one includes every other task. A clear scope allows useful progress while uncertainty is still honestly recorded.",
+            "At completion, retain the installed model, actual source and destination description, relevant advice and user information. Identify restrictions that remain and the appropriate service contact. Do not call a general installation invoice a water-quality certificate unless it actually contains a qualified finding within that scope. If a garden area, household product or intended use changes later, ask whether the earlier arrangement needs review. An installation selected for one set of conditions should not silently be extended to a different purpose because the same hose or pipe still reaches."
+          ],
+          "sourceUrls": [
+            "https://www.yourhome.gov.au/water/wastewater-reuse"
+          ]
+        },
+        {
+          "heading": "Make an enquiry that leaves room for the right answer",
+          "paragraphs": [
+            "A useful brief states the proposed source, intended garden use, available records and practical constraints. Explain uncertainty instead of selecting a product first and asking the plumber to justify it afterwards. Include ownership and access arrangements without sending unrelated personal information. Ask which requirements need confirmation and whether reuse is appropriate at all for the actual site. A conclusion that another water-saving approach is more practical can be a useful outcome. Feasibility advice should not be forced into a promise that a diversion system must be installed.",
+            "For a Melbourne enquiry involving private wastewater connections as part of a greywater proposal, contact Grade A Plumbing on (02) 5837 5457 or email support@gradeaplumbing.store. Confirm suitable scope and availability before booking. This guide does not imply treatment-system certification or all-model servicing. Consult the relevant current health, council and professional advice for the actual arrangement. The goal is a useful garden and manageable water-saving decision, not a connection that merely moves wastewater out of sight while leaving its suitability, maintenance and receiving area unresolved."
+          ],
+          "sourceUrls": [
+            "https://www.betterhealth.vic.gov.au/health/HealthyLiving/greywater-recycling-water-at-home"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can I reuse any non-toilet wastewater in the same way?",
+          "answer": "Do not assume all sources are interchangeable. Obtain advice for the actual source, intended use, treatment and location."
+        },
+        {
+          "question": "Does a small diversion device remove the need for plumbing advice?",
+          "answer": "No. Consult the relevant professional before altering household plumbing and confirm current requirements for the actual proposal."
+        }
+      ]
+    }
   }
 ]
