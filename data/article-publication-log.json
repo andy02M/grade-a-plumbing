@@ -1749,5 +1749,20 @@
     "recordedAt": "2026-12-20T08:44:19.626Z",
     "slug": "basin-pop-up-waste-replacement-overflow-compatibility",
     "url": "https://melbourne.gradeaplumbing.store/blog/basin-pop-up-waste-replacement-overflow-compatibility/"
+  },
+  {
+    "date": "2026-12-21",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-21T01:02:24.158Z",
+    "slug": "grease-interceptor-maintenance-or-blocked-drain-commercial-service",
+    "words": 1206,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-14",
+      "reviewer": "AI editorial source review; not a licensed plumbing inspection",
+      "notes": "Primary utility guidance checked. Distinguishes pump-outs and fault investigation without setting universal intervals or claiming waste-collection capability."
+    }
   }
 ]

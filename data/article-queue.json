@@ -8252,7 +8252,7 @@
     "releasedDate": "2026-12-20"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-14",
     "targetKeyword": "grease interceptor maintenance versus blocked drain",
     "review": {
@@ -8373,7 +8373,8 @@
           "answer": "Use the current agreement, consent and equipment advice for your premises. Do not substitute a generic interval for the applicable instructions."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-21"
   },
   {
     "status": "ready",
