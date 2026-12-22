@@ -7627,5 +7627,121 @@
     ],
     "publishedDate": "2026-12-21",
     "updatedDate": "2026-12-21"
+  },
+  {
+    "title": "Hot Water Thermostats and Tempering Valves: Different Jobs, Different Checks",
+    "slug": "hot-water-thermostat-tempering-valve-different-jobs",
+    "metaTitle": "Hot Water Thermostats and Tempering Valves: Different Jobs, Different Checks",
+    "metaDescription": "Understand why stored-water controls and outlet temperature protection serve different purposes, and what to ask when arranging a hot water assessment.",
+    "excerpt": "Understand why stored-water controls and outlet temperature protection serve different purposes, and what to ask when arranging a hot water assessment.",
+    "author": "Grade A Plumbing",
+    "status": "published",
+    "locationSlugs": [
+      "melbourne"
+    ],
+    "relatedServices": [
+      "hot-water"
+    ],
+    "relatedArticles": [
+      "shower-temperature-keeps-changing-professional-assessment",
+      "how-long-does-a-hot-water-system-last"
+    ],
+    "sources": [
+      {
+        "title": "Victorian Building Authority: temperature control devices for heated water",
+        "url": "https://www.vba.vic.gov.au/__data/assets/pdf_file/0011/170597/Plumbing-HW-01-Installation-of-tempering-valves-and-heat-retention-for-hot-water-piping-CURRENT-25-Sep-2023.pdf",
+        "checkedDate": "2026-12-13"
+      },
+      {
+        "title": "Building and Plumbing Commission: engaging a plumber",
+        "url": "https://www.bpc.vic.gov.au/home-owners/before-you-start-building/engaging-a-plumber",
+        "checkedDate": "2026-12-13"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why the distinction matters",
+        "paragraphs": [
+          "A household can have a heater that appears to be working while the water at a bathroom tap feels wrong. It is tempting to treat every temperature problem as a thermostat setting. That shortcut can miss the separate arrangements that control how hot water is stored and how it reaches an outlet. Understanding those roles helps you describe a concern without deciding which component must be replaced.",
+          "This guide concerns the distinction between heater controls and delivery-temperature protection. It is not an instruction to adjust either. A temperature that seems acceptable to one person does not establish that a system is safe or compliant. If an outlet becomes unexpectedly hot, prevent use of that outlet and arrange professional advice rather than asking someone to repeat the experience. For a Melbourne enquiry, explain the affected room, the heater type if known and what changed."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "The heater and the outlet are separate parts of the question",
+        "paragraphs": [
+          "A thermostat is part of the equipment's temperature-control arrangements. A tempering valve mixes supplies to manage delivered water temperature. The Victorian regulator's heated-water practice note distinguishes storage conditions from delivery protection. Those objectives should be assessed together, rather than changing a storage control simply because a bathroom outlet feels cooler than expected.",
+          "Different systems can use different compliant arrangements. A visible valve is not enough to identify the whole design, and not every installation should be interpreted from a generic internet diagram. The practitioner needs to identify the appliance, any temperature-control equipment and the outlets served. Ask for an explanation of what each part does in your installation. That explanation should also identify any uncertainty where pipes are concealed or records are missing. You do not need to remove covers or trace hot pipes yourself to supply a useful initial report."
+        ],
+        "sourceUrls": [
+          "https://www.vba.vic.gov.au/__data/assets/pdf_file/0011/170597/Plumbing-HW-01-Installation-of-tempering-valves-and-heat-retention-for-hot-water-piping-CURRENT-25-Sep-2023.pdf"
+        ]
+      },
+      {
+        "heading": "Describe the location and pattern without unsafe testing",
+        "paragraphs": [
+          "Start with what has already happened in normal use. Is the concern limited to the shower, present at a basin as well, or noticed in several rooms? Did it start after an installation, servicing, a fixture change or an unrelated water interruption? Record the order of events and any controls that were changed by an authorised person. Describe an intermittent problem as intermittent; a symptom absent during one visit can still need investigation.",
+          "Avoid testing with your hand, collecting very hot water in an open container or involving children in checking the complaint. If you have an existing display reading, photograph it from a safe position and state which display it came from. Do not label that reading as the actual tap temperature. A device setting, a screen message and a measured outlet result are different kinds of evidence. A plumber can decide which measurements are appropriate during the assessment.",
+          "A useful message might say that the bathroom basin became unexpectedly hot after yesterday's work, while the kitchen seemed unchanged during ordinary use. That identifies an affected outlet and a sequence without naming a failed component. Preserve any advice already given about avoiding the outlet. If several people report different experiences, record their observations separately rather than combining them into a single temperature claim that nobody actually measured."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Ask what the assessment will establish",
+        "paragraphs": [
+          "A useful scope asks the practitioner to investigate the reported temperature concern and explain the findings. It does not begin with an instruction to replace a tempering valve solely because someone mentioned one. Ask whether the visit includes identifying the temperature-control arrangement, checking the relevant outlets and recording any limitations. If appliance servicing or electrical investigation may be needed, establish who can undertake that work and whether it is included.",
+          "The Building and Plumbing Commission advises consumers to check the practitioner's registration or licence and the classes of work covered. Treat that as a check of the person attending, not a reason to assume every plumbing business offers every specialist task. Where a fault falls outside the agreed assessment, ask for the next recommended investigation and its purpose. A clear boundary is more useful than an unexplained recommendation to replace several parts at once."
+        ],
+        "sourceUrls": [
+          "https://www.bpc.vic.gov.au/home-owners/before-you-start-building/engaging-a-plumber"
+        ]
+      },
+      {
+        "heading": "Compare repair options against the findings",
+        "paragraphs": [
+          "If replacement of a temperature-control device is recommended, ask what observation or test supports the recommendation. The answer might identify a defective component, an unsuitable arrangement or a further investigation needed to distinguish possibilities. Have the written proposal separate confirmed findings from suspected causes. This helps you compare options without turning a tentative explanation into an established diagnosis.",
+          "Clarify whether the proposed work includes associated connections, access, commissioning and any required documentation. Ask what happens if access reveals another issue. A recommendation concerning safe delivery temperature should explain which outlets it covers and how the completed work will be checked. It should not imply that every unrelated appliance or concealed pipe has been inspected. Keep product details and instructions with the invoice, particularly if the household has several water-heating or mixing devices that might otherwise be confused later."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Plan for the people who use the bathroom",
+        "paragraphs": [
+          "Explain any practical needs that affect the visit. A household may need one bathroom kept available, an accessible route maintained, or a support person present to understand the handover. Describe those needs without sending unnecessary medical or personal information. Ask which outlets must stay out of use and how that restriction will be communicated to everyone at home.",
+          "Do not solve an unexpectedly hot outlet by asking each user to compensate with a different handle position. Equally, do not assume a replacement component makes every outlet safe for every use without the agreed checks. The important handover is specific: what was assessed, what was changed, what was checked and what restrictions remain. If the installation serves several occupants or a rental property, nominate who will receive that information and distribute it. An invoice sent to an owner does not automatically inform the people using the shower."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Keep a record that makes later changes intelligible",
+        "paragraphs": [
+          "A short household record can contain the heater model, the date of the assessment, the described symptom and the work completed. Include the names or locations of affected outlets rather than only writing hot water fixed. If the practitioner provides measured results, preserve the record as supplied instead of rewriting it from memory. Keep any follow-up recommendation beside the completed work so an unresolved issue is not mistaken for a closed one.",
+          "When a new mixer, heater or bathroom is proposed later, give the designer or plumber these records. A previous repair is useful context, but it is not approval for an altered installation. The regulator's practice note addresses changes to heated-water installations as well as temperature protection. Ask the practitioner to determine the requirements applying to the actual alteration, including any relevant exceptions, rather than relying on the age of the house alone."
+        ],
+        "sourceUrls": [
+          "https://www.vba.vic.gov.au/__data/assets/pdf_file/0011/170597/Plumbing-HW-01-Installation-of-tempering-valves-and-heat-retention-for-hot-water-piping-CURRENT-25-Sep-2023.pdf"
+        ]
+      },
+      {
+        "heading": "Arrange a focused enquiry",
+        "paragraphs": [
+          "For Grade A Plumbing, call (02) 5837 5457 or email support@gradeaplumbing.store with your suburb and a concise account of the concern. Explain whether an outlet is currently restricted, whether the problem is sudden or longstanding, and whether a recent contractor has already investigated it. Attach an existing appliance label photograph only if you can take it without approaching unsafe equipment. Keep account numbers and private household documents out of a general enquiry.",
+          "Ask about an assessment before purchasing a replacement thermostat or valve. The useful outcome is an explanation of the installation and a justified next step, not a part chosen from a photograph. If work is arranged, confirm access, who can approve additional work and the expected handover. This article provides consumer context for that conversation; the cited guidance is not a remote diagnosis of your home and does not replace site-specific checks or the manufacturer's instructions."
+        ],
+        "sourceUrls": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I lower the heater setting instead of repairing a temperature problem?",
+        "answer": "Do not use a setting change as a substitute for assessment. Storage conditions and safe delivery have different purposes; ask the appropriate practitioner to identify the system and check the reported concern."
+      },
+      {
+        "question": "Does a thermostat display show the shower temperature?",
+        "answer": "A displayed setting is not a measurement at the shower. Explain what the display shows and let the practitioner determine the required checks."
+      }
+    ],
+    "publishedDate": "2026-12-22",
+    "updatedDate": "2026-12-22"
   }
 ]
