@@ -8504,7 +8504,7 @@
     "releasedDate": "2026-12-22"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-14",
     "targetKeyword": "pressure sewer alarm power outage",
     "review": {
@@ -8617,7 +8617,8 @@
           "answer": "No generic window is promised here. Obtain the operator's current advice for the actual installation and report unsafe conditions or sewage spills promptly."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-23"
   },
   {
     "status": "ready",

@@ -1793,5 +1793,20 @@
     "recordedAt": "2026-12-22T03:12:44.476Z",
     "slug": "hot-water-thermostat-tempering-valve-different-jobs",
     "url": "https://melbourne.gradeaplumbing.store/blog/hot-water-thermostat-tempering-valve-different-jobs/"
+  },
+  {
+    "date": "2026-12-23",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-23T02:03:01.078Z",
+    "slug": "pressure-sewer-alarm-power-outage-operator-boundaries",
+    "words": 1227,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-13",
+      "reviewer": "AI editorial source review; not practitioner certification",
+      "notes": "Operator boundaries and electrical safety sources read13Dec. No reset procedure, pump-service authorisation or storage-time promise."
+    }
   }
 ]
