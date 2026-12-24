@@ -8621,7 +8621,7 @@
     "releasedDate": "2026-12-23"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-13",
     "targetKeyword": "freestanding bath tap replacement planning",
     "review": {
@@ -8740,7 +8740,8 @@
           "answer": "Only assessment can establish the relationship. Describe the hot-water symptom separately from the desired style change and ask which part of the concern the proposal addresses."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-24"
   },
   {
     "status": "ready",
