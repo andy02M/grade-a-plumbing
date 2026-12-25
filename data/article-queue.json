@@ -8744,7 +8744,7 @@
     "releasedDate": "2026-12-24"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-14",
     "targetKeyword": "commercial dishwasher upgrade plumbing assessment",
     "review": {
@@ -8874,7 +8874,8 @@
           "answer": "Not alone. Clarify appliance commissioning, instructions and the business's food-safety arrangements."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-25"
   },
   {
     "status": "ready",

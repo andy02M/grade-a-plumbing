@@ -1837,5 +1837,20 @@
     "recordedAt": "2026-12-24T02:22:12.285Z",
     "slug": "freestanding-bath-tap-replacement-rough-in-service-access",
     "url": "https://melbourne.gradeaplumbing.store/blog/freestanding-bath-tap-replacement-rough-in-service-access/"
+  },
+  {
+    "date": "2026-12-25",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-25T02:18:33.634Z",
+    "slug": "commercial-dishwasher-upgrade-plumbing-brief",
+    "words": 1207,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-14",
+      "reviewer": "AI editorial review; not a licensed practitioner inspection",
+      "notes": "FSANZ and NSW Food Authority pages read. Distinguishes appliance commissioning, plumbing and food safety. No sanitising recipes, temperature prescriptions or site approval claims."
+    }
   }
 ]
