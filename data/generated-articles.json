@@ -8084,5 +8084,121 @@
     ],
     "publishedDate": "2026-12-25",
     "updatedDate": "2026-12-25"
+  },
+  {
+    "title": "Continuous-Flow Hot Water: Plan for Outlets Used Together",
+    "slug": "continuous-flow-hot-water-simultaneous-outlets",
+    "metaTitle": "Continuous-Flow Hot Water: Plan for Outlets Used Together | Grade A Plumbing",
+    "metaDescription": "Assess simultaneous hot water demand without confusing continuous supply with unlimited capacity. Prepare a household usage brief before choosing equipment.",
+    "excerpt": "Assess simultaneous hot water demand without confusing continuous supply with unlimited capacity. Prepare a household usage brief before choosing equipment.",
+    "author": "Grade A Plumbing",
+    "status": "published",
+    "locationSlugs": [
+      "melbourne"
+    ],
+    "relatedServices": [
+      "hot-water"
+    ],
+    "relatedArticles": [
+      "hot-water-tank-size-household-peak-demand",
+      "hot-water-running-cost-comparison-assumptions"
+    ],
+    "sources": [
+      {
+        "title": "Australian Government YourHome: hot water systems",
+        "url": "https://www.yourhome.gov.au/energy/hot-water-systems",
+        "checkedDate": "2026-12-13"
+      },
+      {
+        "title": "Australian Government: hot water systems",
+        "url": "https://www.energy.gov.au/households/hot-water-systems",
+        "checkedDate": "2026-12-13"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Continuous supply still needs a demand brief",
+        "paragraphs": [
+          "Continuous-flow hot water is often described as water heated when needed. That description explains the operating principle, but it does not tell a household whether every desired outlet can be used together comfortably. Choosing equipment requires a conversation about concurrent use, the installed services and the conditions in which the system will operate. A product name alone cannot settle those questions.",
+          "This guide is about overlapping demand in a continuous-flow proposal, rather than estimating stored hot water volume. Start with the household's real routines. Two showers used separately are a different brief from two showers used at the same time as another hot-water outlet. That difference matters even if the total number of occupants stays the same. Describe the service you need instead of asking for the biggest unit that fits on the wall."
+        ],
+        "sourceUrls": [
+          "https://www.yourhome.gov.au/energy/hot-water-systems"
+        ]
+      },
+      {
+        "heading": "Write a simple normal-use timeline",
+        "paragraphs": [
+          "Choose an ordinary busy period and list which activities genuinely overlap. For example, one person might shower while another fills a basin, or a bath might be filled after the showers have finished. These are illustrative patterns, not reported jobs. Write approximate timings and identify which overlaps are essential and which can reasonably be scheduled separately. A useful brief does not need surveillance of the household or a precise record of every litre.",
+          "Include planned changes that could alter that picture, such as another bathroom, more occupants or a fixture replacement. Distinguish confirmed plans from possibilities. If a renovation is only being considered, ask for separate advice about the current installation and future provision. Otherwise a proposal may be assessed against a future load that never arrives, or a current arrangement may be chosen without knowing a second shower is about to be added.",
+          "Distinguish water-using appliances from hot-water-using appliances in the timeline. Check the appliance documentation or ask the installer which supply each machine actually uses; do not assume a dishwasher or washing machine draws from the household heater. Include a second shower because it matters to the proposed demand, but avoid adding unrelated cold-only activities to a hot-water capacity calculation. Still tell the assessor about changes noticed when those activities occur, because the wider water supply may be relevant. This separates the design brief from a symptom report without discarding observations that could help identify another issue."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Read capacity claims with their conditions",
+        "paragraphs": [
+          "The Australian Government distinguishes instantaneous heating from storage heating. With continuous flow, the equipment heats water as it passes through rather than supplying a tank of previously heated water. That makes the conditions attached to a capacity claim important. Ask the installer to explain the model's published performance and the assumptions relevant to your proposed use, rather than comparing only the largest number on different brochures.",
+          "Ask what happens when the incoming water is colder, when outlets overlap and when the required delivered temperature differs. You do not need to calculate a compliant design yourself. The useful question is whether the proposal has been checked against your actual brief and the manufacturer's information. If an estimate is preliminary, have it labelled that way. A preliminary recommendation based on photos should not silently become a guarantee about the completed installation."
+        ],
+        "sourceUrls": [
+          "https://www.energy.gov.au/households/hot-water-systems"
+        ]
+      },
+      {
+        "heading": "Separate equipment output from the rest of the installation",
+        "paragraphs": [
+          "A change in shower performance when another outlet opens does not, by itself, prove the heater is undersized. The water supply, connected fixtures, controls and existing pipework may also need assessment. Record what happens during ordinary use and when it began. If the issue appeared immediately after a fixture change, provide the product details and installation date. Do not adjust gas equipment or remove electrical covers to investigate it.",
+          "Where a replacement is being considered, ask which existing services have been checked and which are assumed suitable. A proposal should identify whether associated plumbing, fuel supply or electrical work is included. The scope may need more than a heater exchange, but that should follow an assessment rather than an automatic package of upgrades. Understanding this boundary also prevents a household from buying a new unit to solve a problem elsewhere in the system."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Make fixture compatibility part of the conversation",
+        "paragraphs": [
+          "YourHome notes that a water-efficient showerhead needs to be compatible with an instantaneous hot water system. Keep the exact fixture details available when discussing a proposal. A showerhead's appearance or efficiency label is not a complete description of how it will work with the selected heater. Likewise, a product labelled for a particular use still needs installation in accordance with its instructions and the applicable requirements.",
+          "If you are selecting new bathroom fittings, tell both the fixture supplier and installer which equipment is proposed. Keep written compatibility advice with the product schedule. Avoid buying several components independently and discovering at installation that the combination was never assessed. Where the existing fixtures will stay, ask whether their relevant characteristics can be checked during the site visit. A replacement heater should be considered as part of the supplied system, rather than as an isolated consumer appliance."
+        ],
+        "sourceUrls": [
+          "https://www.yourhome.gov.au/energy/hot-water-systems"
+        ]
+      },
+      {
+        "heading": "Compare alternatives using the same household expectations",
+        "paragraphs": [
+          "When comparing proposals, give each provider the same overlap brief and site information. Ask each to explain what service level the proposal is intended to provide and any limitations. An option that assumes showers will never overlap should not be compared as though it meets a brief requiring simultaneous use. If different assumptions explain different equipment recommendations, resolve that difference before comparing the bottom line.",
+          "There may also be reasons to discuss a different heating technology rather than another continuous-flow unit. Keep that as a separate comparison with its own space, electrical, operating and household-demand considerations. Do not turn a preference for one technology into a prediction of guaranteed savings or performance. The practical aim is to understand suitable choices and their trade-offs for the property. Request written inclusions covering removal, connections, commissioning, documentation and anything needed from another trade."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Agree on commissioning and the handover",
+        "paragraphs": [
+          "Before work begins, ask what the installer will check when the system is commissioned and how the agreed use case will be addressed. Record any limits associated with fixtures, controls or supplied services. A household demonstration should explain normal operation and the meaning of relevant user controls without inviting unauthorised adjustment of safety or installation settings.",
+          "Keep the model, warranty documents and instructions together. Ask whom to contact if performance is not consistent with the agreed brief, and what observations would help that follow-up. A useful post-installation report states which outlets were in use, what was observed and whether the behaviour has been present since handover. It does not simply say the unit is weak. Specific reporting helps distinguish an equipment concern from a changed usage pattern, a newly fitted fixture or another alteration to the home."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Send a clear Melbourne hot water enquiry",
+        "paragraphs": [
+          "Contact Grade A Plumbing on (02) 5837 5457 or support@gradeaplumbing.store with your suburb, current equipment if known and the outlets that need to operate together. Say whether this is a fault investigation, a planned replacement or a new bathroom project. Those are different starting points, and describing the purpose helps establish the right assessment rather than ordering equipment prematurely.",
+          "For an existing concern, include recent changes and any restrictions already advised by a practitioner. For a new proposal, include the fixture schedule and the proposed location where available. Do not send sensitive documents that are unrelated to the assessment. The information in this guide supports a useful customer brief; it does not establish the heater capacity, service suitability or compliance of an unseen property. Those decisions need the relevant product information and assessment of the installation."
+        ],
+        "sourceUrls": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does continuous flow mean unlimited simultaneous showers?",
+        "answer": "No. Heating water on demand does not establish the capacity of a particular installation. Ask for a recommendation checked against the outlets that will be used together and the relevant operating conditions."
+      },
+      {
+        "question": "Should I buy a larger unit if another tap affects my shower?",
+        "answer": "Arrange assessment first. Equipment capacity is only one possible part of the problem, and a replacement may not address the actual cause."
+      }
+    ],
+    "publishedDate": "2026-12-26",
+    "updatedDate": "2026-12-26"
   }
 ]

@@ -8878,7 +8878,7 @@
     "releasedDate": "2026-12-25"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-13",
     "targetKeyword": "continuous flow hot water simultaneous showers",
     "review": {
@@ -9001,7 +9001,8 @@
           "answer": "Arrange assessment first. Equipment capacity is only one possible part of the problem, and a replacement may not address the actual cause."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-26"
   },
   {
     "status": "ready",

@@ -1859,5 +1859,20 @@
     "recordedAt": "2026-12-25T02:19:26.958Z",
     "slug": "commercial-dishwasher-upgrade-plumbing-brief",
     "url": "https://melbourne.gradeaplumbing.store/blog/commercial-dishwasher-upgrade-plumbing-brief/"
+  },
+  {
+    "date": "2026-12-26",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-26T02:08:54.389Z",
+    "slug": "continuous-flow-hot-water-simultaneous-outlets",
+    "words": 1212,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-13",
+      "reviewer": "AI editorial source review; not a licensed plumbing inspection",
+      "notes": "Reviewed against linked official guidance and the existing catalogue. Planning examples are illustrative. No field inspection, business qualification, price, response-time or savings claim is implied. Site-specific design, current requirements and manufacturer instructions require practitioner assessment."
+    }
   }
 ]
