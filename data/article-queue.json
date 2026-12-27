@@ -9005,7 +9005,7 @@
     "releasedDate": "2026-12-26"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-14",
     "targetKeyword": "combined private sewer drain coordination",
     "review": {
@@ -9120,7 +9120,8 @@
           "answer": "A plumbing report can provide technical findings within scope. Legal cost shares and property rights require the relevant agreement and advice."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-27"
   },
   {
     "status": "ready",
