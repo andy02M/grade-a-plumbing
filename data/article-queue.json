@@ -9124,7 +9124,7 @@
     "releasedDate": "2026-12-27"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-13",
     "targetKeyword": "outdoor shower wastewater planning Victoria",
     "review": {
@@ -9243,7 +9243,8 @@
           "answer": "No universal rule is supplied here. Describe the intended use, water supply and heating needs accurately and obtain advice applying to the actual proposal."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-28"
   },
   {
     "status": "ready",
