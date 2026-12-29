@@ -1925,5 +1925,20 @@
     "recordedAt": "2026-12-28T02:00:31.159Z",
     "slug": "outdoor-shower-wastewater-planning-before-installation",
     "url": "https://melbourne.gradeaplumbing.store/blog/outdoor-shower-wastewater-planning-before-installation/"
+  },
+  {
+    "date": "2026-12-29",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-29T04:10:33.633Z",
+    "slug": "accessible-bathroom-fixture-replacement-protect-design",
+    "words": 1201,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-14",
+      "reviewer": "AI editorial review, not access certification or a plumbing inspection",
+      "notes": "AHRC and WorkSafe guidance read. No dimensions, compliance determination or occupancy approval. Whole-room design and suitable professional input are distinguished from plumbing completion."
+    }
   }
 ]

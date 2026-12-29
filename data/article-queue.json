@@ -9247,7 +9247,7 @@
     "releasedDate": "2026-12-28"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-14",
     "targetKeyword": "accessible bathroom fixture replacement planning",
     "review": {
@@ -9358,7 +9358,8 @@
           "answer": "Only its stated scope is covered. Identify any additional building, access or other review separately."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-29"
   },
   {
     "status": "ready",
