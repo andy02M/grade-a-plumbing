@@ -9362,7 +9362,7 @@
     "releasedDate": "2026-12-29"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-13",
     "targetKeyword": "relocating hot water system planning",
     "review": {
@@ -9486,7 +9486,8 @@
           "answer": "Have the screen design assessed before construction. It must not undermine the installation requirements or required servicing access."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-30"
   },
   {
     "status": "ready",
