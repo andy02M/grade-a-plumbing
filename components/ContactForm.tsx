@@ -2,6 +2,7 @@
 
 import { FormEvent, useState, useEffect, useRef } from "react";
 import { quoteServiceOptions, quoteServiceDefault } from '@/lib/quote-context';
+import { QUOTE_MEDIA_ACCEPT, QUOTE_MEDIA_HELP, validateQuoteMedia } from '@/lib/quote-media';
 
 type ContactFormProps = {
   compact?: boolean;
@@ -18,6 +19,8 @@ export function ContactForm({ compact = false, tone = "light", defaultSuburb = '
   const suburbEdited = useRef(false);
   const serviceEdited = useRef(false);
   const submissionLock = useRef(false);
+  const mediaInput = useRef<HTMLInputElement>(null);
+  const [attachments, setAttachments] = useState<File[]>([]);
   useEffect(() => {if(!suburbEdited.current)setSuburb(defaultSuburb);},[defaultSuburb]);
   useEffect(() => {if(!serviceEdited.current)setSelectedService(quoteServiceDefault(defaultService));},[defaultService]);
   const [submitState, setSubmitState] = useState<{
@@ -31,10 +34,16 @@ export function ContactForm({ compact = false, tone = "light", defaultSuburb = '
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if(submissionLock.current) return;
+    const mediaError = validateQuoteMedia(attachments);
+    if (mediaError) {
+      setSubmitState({ type: "error", message: mediaError });
+      return;
+    }
     submissionLock.current=true;
 
     const form = event.currentTarget;
     const formData = new FormData(form);
+    formData.set("source", compact ? "Homepage quote form" : "Contact page quote form");
 
     setIsSubmitting(true);
     setSubmitState({ type: "idle" });
@@ -42,31 +51,23 @@ export function ContactForm({ compact = false, tone = "light", defaultSuburb = '
     try {
       const response = await fetch("/api/quote", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          name: String(formData.get("name") ?? ""),
-          phone: String(formData.get("phone") ?? ""),
-          email: String(formData.get("email") ?? ""),
-          suburb: String(formData.get("suburb") ?? ""),
-          service: String(formData.get("service") ?? ""),
-          message: String(formData.get("message") ?? ""),
-          source: compact ? "Homepage quote form" : "Contact page quote form"
-        })
+        body: formData
       });
 
-      const result = (await response.json()) as {
+      const result = (await response.json().catch(() => ({}))) as {
         error?: string;
         message?: string;
         referenceId?: string;
       };
 
       if (!response.ok) {
-        throw new Error(result.error ?? "We could not submit your quote right now.");
+        throw new Error(result.error ?? (response.status === 413
+          ? "Your attachments are too large. Please keep the total under 4 MB."
+          : "We could not submit your quote right now. Please try again or call us."));
       }
 
       form.reset();
+      setAttachments([]);
       setSubmitState({
         type: "success",
         message: result.message ?? "Thanks, your enquiry has been sent.",
@@ -110,7 +111,7 @@ export function ContactForm({ compact = false, tone = "light", defaultSuburb = '
   }
 
   return (
-    <form className="grid gap-4" onSubmit={handleSubmit}>
+    <form className="grid gap-4" onSubmit={handleSubmit} encType="multipart/form-data" aria-busy={isSubmitting}>
       <div className={compact ? "grid gap-4" : "grid gap-4 sm:grid-cols-2"}>
         <Field dark={dark} label="Name" name="name" placeholder="Your name" required />
         <Field
@@ -121,9 +122,7 @@ export function ContactForm({ compact = false, tone = "light", defaultSuburb = '
           required
           type="tel"
         />
-        {!compact ? (
-          <Field dark={dark} label="Email" name="email" placeholder="you@example.com" type="email" />
-        ) : null}
+        <Field dark={dark} label="Email" name="email" placeholder="you@example.com" type="email" required />
         <Field dark={dark} label="Suburb, state and postcode" name="suburb" placeholder="Suburb, state and postcode" required value={suburb} onChange={value=>{suburbEdited.current=true;setSuburb(value);}} />
       </div>
 
@@ -173,6 +172,40 @@ export function ContactForm({ compact = false, tone = "light", defaultSuburb = '
           }
         />
       </label>
+
+      <div className={`grid gap-2 text-sm ${dark ? "text-white" : "text-brand-charcoal"}`}>
+        <label className="grid gap-2 font-bold">
+          Add photos or a video
+          <input
+            ref={mediaInput}
+            type="file"
+            name="attachments"
+            accept={QUOTE_MEDIA_ACCEPT}
+            multiple
+            disabled={isSubmitting}
+            className="w-full min-w-0 rounded-md border border-slate-300 p-3 text-sm font-normal file:mr-3 file:rounded-full file:border-0 file:bg-blue-50 file:px-3 file:py-2 file:font-semibold file:text-blue-800"
+            onChange={event => {
+              const selected = Array.from(event.target.files ?? []);
+              setAttachments(selected);
+              const error = validateQuoteMedia(selected);
+              setSubmitState(error ? { type: "error", message: error } : { type: "idle" });
+            }}
+          />
+          <span className="text-xs font-normal leading-5">{QUOTE_MEDIA_HELP}</span>
+        </label>
+        {attachments.length > 0 && (
+          <div className="grid gap-2">
+            <ul className="grid gap-1 break-all text-xs" aria-label="Selected attachments">
+              {attachments.map((file, index) => <li key={index}>{file.name} ({(file.size / 1024 / 1024).toFixed(2)} MB)</li>)}
+            </ul>
+            <button type="button" className="justify-self-start text-xs font-semibold underline" disabled={isSubmitting} onClick={() => {
+              if (mediaInput.current) mediaInput.current.value = "";
+              setAttachments([]);
+              setSubmitState({ type: "idle" });
+            }}>Remove attachments</button>
+          </div>
+        )}
+      </div>
 
       {submitState.type === "error" ? (
         <p
@@ -236,7 +269,7 @@ function Field({
 }) {
   return (
     <label className={`grid gap-2 text-sm font-bold ${dark ? "text-white" : "text-brand-charcoal"}`}>
-      {label}
+      {label}{required ? " (required)" : ""}
       <input
         className={`min-h-12 rounded-md border px-3 text-base font-medium outline-none transition ${
           dark

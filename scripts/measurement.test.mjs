@@ -36,16 +36,21 @@ test("accepted quote measurement requires provider acceptance and contains no cu
  const source=readFileSync(new URL('../app/api/quote/route.ts',import.meta.url),'utf8');
  const output=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText;
  const logs=[];let accepted=true;const module={exports:{}};
- runInNewContext(output,{module,exports:module.exports,crypto:{randomUUID},process:{env:{NODE_ENV:'production',RESEND_API_KEY:'mock-key'}},console:{info:(...args)=>logs.push(args),error:()=>{}},fetch:async()=>({ok:accepted,text:async()=>"Mock provider failure"}),require:specifier=>{
+ const media={exports:{}}, parser={exports:{}};
+ const compile=path=>ts.transpileModule(readFileSync(new URL(path,import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText;
+ runInNewContext(compile('../lib/quote-media.ts'),{module:media,exports:media.exports});
+ runInNewContext(compile('../lib/quote-request.ts'),{module:parser,exports:parser.exports,Buffer,Response,require:specifier=>{assert.equal(specifier,'./quote-media');return media.exports;}});
+ runInNewContext(output,{module,exports:module.exports,AbortSignal,crypto:{randomUUID},process:{env:{NODE_ENV:'production',RESEND_API_KEY:'mock-key'}},console:{info:(...args)=>logs.push(args),error:()=>{}},fetch:async()=>({ok:accepted,text:async()=>"Mock provider failure"}),require:specifier=>{
   if(specifier==='next/server')return {NextResponse:{json:(body,options)=>({status:options?.status??200,body})}};
   if(specifier==='@/lib/site')return {site:{phone:'(02) 5837 5457',email:'support@gradeaplumbing.store'}};
   if(specifier==='@/lib/measurement')return {measurementContext};
+  if(specifier==='@/lib/quote-request')return parser.exports;
   throw Error(specifier);
  }});
- const body={name:'Private name',phone:'0400000000',suburb:'Coburg',service:'Blocked drain',source:'Homepage quote form'};
+ const body={name:'Private name',phone:'0400000000',email:'private@example.com',suburb:'Coburg',service:'Blocked drain',source:'Homepage quote form'};
  const request=()=>new Request('https://coburg.gradeaplumbing.store/api/quote',{method:'POST',headers:{host:'coburg.gradeaplumbing.store','content-type':'application/json'},body:JSON.stringify(body)});
  assert.equal((await module.exports.POST(request())).status,200);
  const event=JSON.parse(logs.find(row=>row[0]==='site_measurement')[1]);
  assert.equal(event.event,'quote_accepted');assert.equal(event.locationSlug,'coburg');assert.equal(event.pageType,'home');assert.ok(!JSON.stringify(event).includes('Private'));assert.ok(!JSON.stringify(event).includes(body.phone));
- logs.length=0;accepted=false;assert.equal((await module.exports.POST(request())).status,500);assert.equal(logs.length,0);
+ logs.length=0;accepted=false;assert.equal((await module.exports.POST(request())).status,502);assert.equal(logs.length,0);
 });

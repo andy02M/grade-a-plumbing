@@ -1,18 +1,9 @@
 import { NextResponse } from "next/server";
 import { site } from "@/lib/site";
 import { measurementContext } from "@/lib/measurement";
+import { readQuoteRequest, QuoteRequestError, type QuotePayload, type QuoteAttachment } from "@/lib/quote-request";
 
 export const runtime = "nodejs";
-
-type QuotePayload = {
-  name: string;
-  phone: string;
-  email?: string;
-  suburb: string;
-  service: string;
-  message?: string;
-  source?: string;
-};
 
 type StoredQuote = QuotePayload & {
   id: string;
@@ -25,12 +16,7 @@ const canStoreLocally = process.env.NODE_ENV !== "production";
 
 export async function POST(request: Request) {
   try {
-    const payload = (await request.json()) as Partial<QuotePayload>;
-    const validationError = validateQuote(payload);
-
-    if (validationError) {
-      return NextResponse.json({ error: validationError }, { status: 400 });
-    }
+    const { payload, attachments } = await readQuoteRequest(request);
 
     const submission: StoredQuote = {
       id: crypto.randomUUID().slice(0, 8).toUpperCase(),
@@ -57,10 +43,14 @@ export async function POST(request: Request) {
     }
 
     try {
-      emailed = await sendQuoteEmail(submission);
-    } catch (error) {
-      console.error("Quote email failed", error);
+      emailed = await sendQuoteEmail(submission, attachments);
+    } catch {
+      console.error("Quote email failed", { referenceId: submission.id });
+      // A configured provider failure must be visible even in development.
+      return NextResponse.json({ error: quoteSubmissionError }, { status: 502 });
     }
+
+    if (attachments.length && !emailed) return NextResponse.json({ error: quoteSubmissionError }, { status: 503 });
 
     if (!stored && !emailed) {
       return NextResponse.json(
@@ -77,10 +67,13 @@ export async function POST(request: Request) {
       ok: true,
       referenceId: submission.id,
       message:
-        "Your free quote request has been received. We will review it and get back to you as soon as possible."
+        emailed
+          ? "Your free quote request has been received. We will review it and get back to you as soon as possible."
+          : "Saved locally for development only. Email delivery is not configured."
     });
   } catch (error) {
-    console.error("Quote submission error", error);
+    if (error instanceof QuoteRequestError) return NextResponse.json({ error: error.message }, { status: error.status });
+    console.error("Quote submission failed");
 
     return NextResponse.json(
       {
@@ -91,19 +84,6 @@ export async function POST(request: Request) {
   }
 }
 
-function validateQuote(payload: Partial<QuotePayload>) {
-  if (!payload.name?.trim()) return "Please enter your name.";
-  if (!payload.phone?.trim()) return "Please enter your phone number.";
-  if (!payload.suburb?.trim()) return "Please enter your suburb.";
-  if (!payload.service?.trim()) return "Please select the plumbing service you need.";
-
-  if (payload.email && payload.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
-    return "Please enter a valid email address.";
-  }
-
-  return null;
-}
-
 function storeQuote(submission: StoredQuote) {
   localQuoteSubmissions.push(submission);
   console.info("Local quote submission received", {
@@ -112,7 +92,7 @@ function storeQuote(submission: StoredQuote) {
   });
 }
 
-async function sendQuoteEmail(submission: StoredQuote) {
+async function sendQuoteEmail(submission: StoredQuote, attachments: QuoteAttachment[]) {
   const resendApiKey = process.env.RESEND_API_KEY;
 
   if (!resendApiKey) {
@@ -125,10 +105,12 @@ async function sendQuoteEmail(submission: StoredQuote) {
       Authorization: `Bearer ${resendApiKey}`,
       "Content-Type": "application/json"
     },
+    signal: AbortSignal.timeout(20000),
     body: JSON.stringify({
       from: process.env.QUOTE_FROM_EMAIL ?? "Grade A Plumbing Quotes <onboarding@resend.dev>",
       to: [site.email, "zenn@gradeaplumbing.store"],
       reply_to: submission.email || undefined,
+      attachments: attachments.length ? attachments : undefined,
       subject: `New free quote request from ${submission.name}`,
       text: [
         `Reference: ${submission.id}`,
@@ -139,7 +121,8 @@ async function sendQuoteEmail(submission: StoredQuote) {
         `Email: ${submission.email || "Not provided"}`,
         `Suburb: ${submission.suburb}`,
         `Service: ${submission.service}`,
-        `Message: ${submission.message || "No message provided"}`
+        `Message: ${submission.message || "No message provided"}`,
+        `Attachments: ${attachments.map(file => file.filename).join(", ") || "None"}`
       ].join("\n"),
       html: `
         <h2>New Grade A Plumbing quote request</h2>
@@ -152,13 +135,13 @@ async function sendQuoteEmail(submission: StoredQuote) {
         <p><strong>Suburb:</strong> ${escapeHtml(submission.suburb)}</p>
         <p><strong>Service:</strong> ${escapeHtml(submission.service)}</p>
         <p><strong>Message:</strong><br>${escapeHtml(submission.message || "No message provided").replace(/\n/g, "<br>")}</p>
+        <p><strong>Attachments:</strong> ${escapeHtml(attachments.map(file => file.filename).join(", ") || "None")}</p>
       `
     })
   });
 
   if (!response.ok) {
-    const errorText = await response.text();
-    throw new Error(`Resend error: ${errorText}`);
+    throw new Error("Quote notification was rejected.");
   }
 
   return true;
