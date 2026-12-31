@@ -1969,5 +1969,20 @@
     "recordedAt": "2026-12-30T02:34:10.805Z",
     "slug": "moving-hot-water-unit-new-location-assessment",
     "url": "https://melbourne.gradeaplumbing.store/blog/moving-hot-water-unit-new-location-assessment/"
+  },
+  {
+    "date": "2026-12-31",
+    "outcome": "prepared",
+    "recordedAt": "2026-12-31T02:21:41.302Z",
+    "slug": "overflow-relief-gully-garden-levels-protect-function",
+    "words": 1210,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-13",
+      "reviewer": "AI editorial source review; not practitioner certification",
+      "notes": "Purpose/access checked against current BPC note and retailer. No numeric design rules, DIY alteration or remote compliance finding."
+    }
   }
 ]
