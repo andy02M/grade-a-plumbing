@@ -9608,7 +9608,7 @@
     "releasedDate": "2026-12-31"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-13",
     "targetKeyword": "boiling chilled kitchen tap installation planning",
     "review": {
@@ -9734,7 +9734,8 @@
           "answer": "No manufacturer-authorised status is claimed in this guide. Confirm the offered plumbing scope and use the manufacturer's official support process where required."
         }
       ]
-    }
+    },
+    "releasedDate": "2027-01-01"
   },
   {
     "status": "ready",
