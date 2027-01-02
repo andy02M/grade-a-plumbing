@@ -9490,7 +9490,7 @@
     "releasedDate": "2026-12-30"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-14",
     "targetKeyword": "overflow relief gully garden levels",
     "review": {
@@ -9604,10 +9604,11 @@
           "answer": "No. Visibility alone does not establish the relevant levels, overflow path or access. Include the proposed changes in a property-specific assessment."
         }
       ]
-    }
+    },
+    "releasedDate": "2026-12-31"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-13",
     "targetKeyword": "boiling chilled kitchen tap installation planning",
     "review": {
@@ -9733,7 +9734,8 @@
           "answer": "No manufacturer-authorised status is claimed in this guide. Confirm the offered plumbing scope and use the manufacturer's official support process where required."
         }
       ]
-    }
+    },
+    "releasedDate": "2027-01-01"
   },
   {
     "status": "ready",
