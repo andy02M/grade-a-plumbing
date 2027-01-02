@@ -9738,7 +9738,7 @@
     "releasedDate": "2027-01-01"
   },
   {
-    "status": "ready",
+    "status": "released",
     "availableFrom": "2026-12-14",
     "targetKeyword": "urinal keeps flushing fault assessment",
     "review": {
@@ -9859,7 +9859,8 @@
           "answer": "Not necessarily. Flushing, drainage and component compatibility require appropriate assessment."
         }
       ]
-    }
+    },
+    "releasedDate": "2027-01-02"
   },
   {
     "status": "ready",

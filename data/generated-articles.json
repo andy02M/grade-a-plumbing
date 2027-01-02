@@ -8867,5 +8867,119 @@
     ],
     "publishedDate": "2027-01-01",
     "updatedDate": "2027-01-01"
+  },
+  {
+    "title": "A Urinal Keeps Flushing or Does Not Flush: Report the Pattern Before Changing Controls",
+    "slug": "urinal-keeps-flushing-or-no-flush-report-pattern",
+    "metaTitle": "Urinal Flush Faults: What to Report | Grade A Plumbing",
+    "metaDescription": "Describe continuous, repeated or missing urinal flushing with useful observations, model information and a defined assessment instead of adjusting unfamiliar controls.",
+    "excerpt": "A public or workplace urinal fault can involve the fixture, controls or wider services. Build a useful report without experimenting with settings.",
+    "author": "Grade A Plumbing",
+    "status": "published",
+    "locationSlugs": [
+      "melbourne"
+    ],
+    "relatedServices": [
+      "commercial-plumbing",
+      "blocked-drains"
+    ],
+    "relatedArticles": [
+      "small-business-plumbing-asset-register-maintenance-priorities",
+      "why-drains-keep-blocking"
+    ],
+    "sources": [
+      {
+        "title": "Australian Government: water rating label",
+        "url": "https://www.waterrating.gov.au/consumers/water-rating-label",
+        "checkedDate": "2026-12-14"
+      },
+      {
+        "title": "Water Corporation: business water saving tips",
+        "url": "https://www.watercorporation.com.au/help-and-advice/waterwise/business/business-water-saving-tips",
+        "checkedDate": "2026-12-14"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Begin with the observable pattern",
+        "paragraphs": [
+          "A urinal that appears to run continuously can waste water and create a maintenance concern, but the observation does not identify the failed component. A fixture without visible flushing might have a different operating arrangement from the one staff expect. Start with what is observed during normal use rather than changing settings or buying parts from a guessed diagnosis.",
+          "Identify whether the issue affects one fixture, several fixtures sharing equipment or the whole washroom. Record when it began and whether it appears during ordinary use, cleaning or quiet periods. Water flowing without an apparent break, repeated activations and no observed activation are different reports. Keep them separate instead of describing every condition as a broken sensor.",
+          "If water is escaping, drainage is failing or the floor has become unsafe, restrict access through the site's procedures and arrange an appropriate response. Do not repeatedly trigger the system to demonstrate the issue. Staff should not open electrical controls, remove covers or operate unidentified valves while collecting information."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Identify the system without dismantling it",
+        "paragraphs": [
+          "Find existing equipment records, instructions and safely visible model details. A maintenance register may identify the fixture and control separately. Do not assume a label on one part describes the complete installation, especially where components have been replaced over time. State clearly when model information remains unknown.",
+          "Photographs of the fixture and wider context can help an assessor prepare. Arrange privacy appropriately in an occupied washroom and avoid images containing people or personal information. A photograph does not establish the internal arrangement or show that a proposed replacement is compatible. It is background for an assessment, not a remote technical clearance.",
+          "Ask the building manager about shared equipment and recent service work. A controls change, cleaning change or replacement component may provide useful context without proving the cause. Retain the earlier report so the next provider can distinguish what was assessed from what someone merely expected the earlier attendance to cover."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Separate flushing from drainage and odour concerns",
+        "paragraphs": [
+          "Activation, water supply, drainage and odour may be reported together but can require different questions. A fixture might activate as expected while draining poorly. Another may have an unfamiliar flush pattern without visible drainage failure. Do not select a new flushing component as the answer to an unassessed drainage symptom.",
+          "If odour is involved, record location and timing without asking staff to trace gases or open drainage points. Ordinary cleaning information can help, but adding strong products is not a diagnostic test. Tell the contractor what products have already been used and provide available labels or safety information.",
+          "When other fixtures are affected, include them in the report. That may change the appropriate investigation boundary. Conversely, a local repair should not be described as an assessment of the whole connected system unless that wider scope was actually completed. Ask the provider to explain what its proposed visit will establish."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Use water-efficiency information for the right comparison",
+        "paragraphs": [
+          "The Australian Government explains that WELS urinal consumption information is expressed per flush and per stall. This can assist comparison of relevant registered products when considering replacement. It does not measure the water currently wasted by a particular faulty installation or show that a new component will fit its controls.",
+          "Water Corporation's business guidance includes attention to urinal flushing arrangements. It is Western Australian utility advice, not a Victorian installation rule or a forecast of savings for this site. Use it as a reason to discuss unnecessary consumption with an assessor, not as authority to change unfamiliar settings.",
+          "If replacement is recommended, ask what problem it addresses and what supports any water-use estimate. A lower labelled figure is only part of suitability. The actual fixture, connections and maintenance arrangement need consideration. Avoid treating a percentage mentioned in another building's case study as a result this business will achieve.",
+          "A quotation comparison should identify whether it covers a control repair, a replacement component or a wider fixture change. Those proposals can have different purposes and exclusions even when each uses the word repair. Ask about access, commissioning information and any work to surrounding finishes. Do not compare prices as though the scopes were identical until the differences have been explained. A defined investigation may be the useful first stage when there is not enough evidence to select a replacement.",
+          "Where a building manager holds consumption data, provide relevant periods and explain what the meter covers. A change in whole-building use does not identify one fixture's contribution. Combining the observation report with appropriate records may improve the discussion, but it should not be used to claim a precise waste volume without a suitable basis. Keep hypotheses visible as hypotheses rather than converting them into facts in the maintenance register."
+        ],
+        "sourceUrls": [
+          "https://www.waterrating.gov.au/consumers/water-rating-label",
+          "https://www.watercorporation.com.au/help-and-advice/waterwise/business/business-water-saving-tips"
+        ]
+      },
+      {
+        "heading": "Define the service rather than improvising an adjustment",
+        "paragraphs": [
+          "A visible control does not mean site staff should adjust it. Changes may affect operation in ways not apparent during a short observation. Obtain appropriate advice for the installed system and use current manufacturer information rather than instructions for a similar-looking model.",
+          "Clarify whether the visit concerns plumbing, specialist controls or both. If another practitioner or equipment provider is needed, establish who arranges that work. A plumbing enquiry should not silently expand beyond the agreed role, while a controls attendance should not be assumed to assess drainage or every connected fixture.",
+          "If a temporary measure is proposed, record its purpose, limits and follow-up. Visible flow stopping does not alone establish normal function. The authorised site contact should understand the actual status: available for use, restricted or awaiting further work. Make sure that information reaches later shifts instead of remaining in one employee's messages."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Plan access and keep the work location unambiguous",
+        "paragraphs": [
+          "Nominate a site contact and explain when the washroom can be made available. The business needs to consider suitable facilities during any interruption; the booking does not decide that question. Tell the provider about security entry, locked service areas and shared equipment before attendance.",
+          "Use a stable reference such as west washroom left fixture rather than a nickname familiar only to one shift. Apply that reference to photographs and service records. In a building with several similar fixtures, accurate identification can prevent the wrong unit being inspected or a previous repair being attributed to an unrelated fault.",
+          "Consider a hypothetical report saying all urinals run at night. Ask which room was observed, when and whether existing instructions describe the arrangement. The provider can then explain what further assessment is appropriate. This does not mean the pattern is normal or faulty; it prevents an unsupported whole-building diagnosis from replacing useful evidence."
+        ],
+        "sourceUrls": []
+      },
+      {
+        "heading": "Make the result useful when the symptom returns",
+        "paragraphs": [
+          "Request a record of confirmed findings, work completed and any remaining recommendation. Separate a suspected cause from one established within the assessment. Retain component model information and relevant instructions where replacements were made. If a symptom returns, the new report should reference the previous job rather than begin as an unrelated request.",
+          "Record the circumstances of ordinary operation after handover. An issue after a quiet weekend may differ from one during a busy event. Do not create repeated artificial trials or change settings to reproduce it. Accurate observations help the appropriate provider decide whether follow-up needs a different scope.",
+          "For commercial plumbing enquiries, contact Grade A Plumbing on (02) 5837 5457 or support@gradeaplumbing.store. Include the premises suburb, fixture reference and observed pattern. Confirm assessment scope, availability and charges. The Melbourne homepage and commercial plumbing service page provide related information; this guide cannot diagnose an installation remotely."
+        ],
+        "sourceUrls": []
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should staff adjust the sensor when flushing seems excessive?",
+        "answer": "Do not experiment with unfamiliar controls. Identify the equipment and arrange appropriate assessment or servicing."
+      },
+      {
+        "question": "Will a lower-consumption flushing device fix poor drainage?",
+        "answer": "Not necessarily. Flushing, drainage and component compatibility require appropriate assessment."
+      }
+    ],
+    "publishedDate": "2027-01-02",
+    "updatedDate": "2027-01-02"
   }
 ]

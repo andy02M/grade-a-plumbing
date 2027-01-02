@@ -2013,5 +2013,20 @@
     "recordedAt": "2027-01-01T02:34:42.730Z",
     "slug": "boiling-chilled-kitchen-tap-underbench-installation-planning",
     "url": "https://melbourne.gradeaplumbing.store/blog/boiling-chilled-kitchen-tap-underbench-installation-planning/"
+  },
+  {
+    "date": "2027-01-02",
+    "outcome": "prepared",
+    "recordedAt": "2027-01-02T02:31:57.836Z",
+    "slug": "urinal-keeps-flushing-or-no-flush-report-pattern",
+    "words": 1201,
+    "method": "reviewed-queue",
+    "review": {
+      "status": "approved",
+      "method": "source-checked-editorial-review",
+      "checkedDate": "2026-12-14",
+      "reviewer": "AI editorial source review, not a plumbing inspection",
+      "notes": "WELS label and Water Corporation business guidance read. No prescribed settings or device selection; WA advice not represented as Victorian installation law."
+    }
   }
 ]
